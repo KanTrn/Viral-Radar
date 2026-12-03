@@ -1,0 +1,31 @@
+name: Viral Story Radar Cron
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch: # Allows manual 1-click run anytime
+
+permissions:
+  contents: write
+
+jobs:
+  mine-stories:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: pip install feedparser requests
+      - name: Run Psychology Story Miner
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python3 story_miner.py
+      - name: Commit & push permanent cloud archive (data/stories_db.json)
+        run: |
+          git config user.name "Viral Story Radar Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/stories_db.json
+          git diff --staged --quiet || git commit -m "chore: update cloud story archive"
+          git push
