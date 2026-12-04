@@ -1,5 +1,131 @@
 [
   {
+    "id": "gh-205776684",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Ukraine-founded drone maker plans Japan production hub in 2027",
+    "summary": "Uforce already has local investors and is speaking with Japanese companies about partnerships.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/uforce-drone-japan/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/uforce-drone-japan/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Ukraine-founded drone maker plans Japan production hub in 2027.",
+    "hasImage": true,
+    "pubDate": "2026-12-04T15:42:38.713344Z"
+  },
+  {
+    "id": "gh-7041888",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Classics revived, Grand Theft AI: Gaming’s wild 2026",
+    "summary": "A remake of a 1998 classic might be the year's best game, but the most consequential story of the year happened away from controllers.",
+    "url": "https://www.japantimes.co.jp/life/2026/12/04/digital/japan-games-2026/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/life/2026/12/04/digital/japan-games-2026/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Classics revived, Grand Theft AI: Gaming’s wild 2026.",
+    "hasImage": true,
+    "pubDate": "2026-12-04T15:42:38.712076Z"
+  },
+  {
+    "id": "gh-869826357",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan’s ¥314 trillion GPIF considering plan to open offices overseas",
+    "summary": "Nearly half of the fund's assets are invested abroad, while its operations remain based in Japan.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/japan-government-pension-investment-fund-foreign-offices/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/04/companies/japan-government-pension-investment-fund-foreign-offices/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan’s ¥314 trillion GPIF considering plan to open offices overseas.",
+    "hasImage": true,
+    "pubDate": "2026-12-04T15:42:38.711335Z"
+  },
+  {
+    "id": "gh-843816392",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japanese TV looked beyond its borders in 2026",
+    "summary": "From prestige dramas to reality dating shows, Japanese entertainment pushed the boundaries of domestic storytelling for a global audience in 2026.",
+    "url": "https://www.japantimes.co.jp/culture/2026/12/04/tv-streaming/2026-year-in-tv-co-productions/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/culture/2026/12/04/tv-streaming/2026-year-in-tv-co-productions/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japanese TV looked beyond its borders in 2026.",
+    "hasImage": true,
+    "pubDate": "2026-12-04T15:42:38.710605Z"
+  },
+  {
+    "id": "gh-120930947",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese late bloomer rises from last in secondary school class to study at top university",
+    "summary": "Despite being just 29, Zheng Enbo has already lived a life that many would consider remarkable.\nZheng owns a small bookshop in a residential area of Ningbo, in eastern China’s Zhejiang province.\nHe is also a writer. Last year, he published ",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376874/chinese-late-bloomer-rises-last-secondary-school-class-study-top-university",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376874/chinese-late-bloomer-rises-last-secondary-school-class-study-top-university"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese late bloomer rises from last in secondary school class to study.",
+    "hasImage": true,
+    "pubDate": "2026-12-04T15:42:36.979263Z"
+  },
+  {
+    "id": "gh-271067734",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "‘A dark chapter in our history’: France returns remains of six Indigenous people kept in ‘human zoo’",
+    "summary": " President Macron calls handover of four men and two women exhibited at Paris amusement park in 19th century an ‘act of truth’  France has returned the remains of six Indigenous people who died while on exhibit at a “human zoo” in 19th-cent",
+    "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/2026/dec/04/france-returns-remains-indigenous-people-human-zoo-paris"
+      }
+    ],
+    "score": 3,
+    "customHook": "‘A dark chapter in our history’: France returns remains of six Indigenous.",
+    "hasImage": false,
+    "pubDate": "2026-12-04T15:42:36.044488Z"
+  },
+  {
+    "id": "gh-329593556",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Remains of another 21 infants found at former mother-and-baby home",
+    "summary": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+    "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Remains of another 21 infants found at former mother-and-baby home.",
+    "hasImage": true,
+    "pubDate": "2026-12-04T15:42:35.978110Z"
+  },
+  {
     "id": "gh-573092458",
     "source": "UPI Odd News",
     "region": "Global",
