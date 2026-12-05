@@ -1,5 +1,131 @@
 [
   {
+    "id": "gh-74993586",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Takaichi top political funds earner among party chiefs in 2025",
+    "summary": "It was the 12th straight year for the president of the ruling Liberal Democratic Party to rank first.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/takaichi-political-funds-top-earner/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/politics/takaichi-political-funds-top-earner/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Takaichi top political funds earner among party chiefs in 2025.",
+    "hasImage": true,
+    "pubDate": "2026-12-05T06:31:12.561030Z"
+  },
+  {
+    "id": "gh-270981871",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan to slash GSDF personnel by 10,000 in 10 years",
+    "summary": "The planned reduction and reorganization will be included in three key national security documents to be revised this month.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-cut-gsdf-personnel-10000-decade/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-cut-gsdf-personnel-10000-decade/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan to slash GSDF personnel by 10,000 in 10 years.",
+    "hasImage": true,
+    "pubDate": "2026-12-05T06:31:12.560462Z"
+  },
+  {
+    "id": "gh-298030573",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan to shorten stockpiled rice storage period to three years",
+    "summary": "The plan reflects the long times it took to inspect the quality of stockpiled rice, when it was released to address shortages from around 2024.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-stockpiled-rice-storage-period/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/05/japan/japan-stockpiled-rice-storage-period/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan to shorten stockpiled rice storage period to three years.",
+    "hasImage": true,
+    "pubDate": "2026-12-05T06:31:12.560111Z"
+  },
+  {
+    "id": "gh-422847389",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Trains stopped, police dispatched to station in Japan to question man holding backscratcher",
+    "summary": "Osaka incident was a real head/back-scratcher. At around 7:30 in the morning on December 1, police in Osaka received a report, relayed from a worker at Bishoen train station on the Hanwa Line in the city’s Abeno Ward. The station employee’s",
+    "url": "https://soranews24.com/2026/12/05/trains-stopped-police-dispatched-to-station-in-japan-to-question-man-holding-backscratcher/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/05/trains-stopped-police-dispatched-to-station-in-japan-to-question-man-holding-backscratcher/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Trains stopped, police dispatched to station in Japan to question man holding.",
+    "hasImage": true,
+    "pubDate": "2026-12-05T06:31:10.966781Z"
+  },
+  {
+    "id": "gh-208089497",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "China mum locks girl at home over ‘unfriendly’ school to set ‘homeschool example for humanity’",
+    "summary": "A court in Shanghai has revoked a mother’s guardianship of her eight-year-old daughter after she refused to send the girl to school, claiming she was “setting an example of home schooling for humanity”.\nEven after the ruling took effect, th",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376948/china-mum-locks-girl-home-over-unfriendly-school-set-homeschool-example-humanity",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376948/china-mum-locks-girl-home-over-unfriendly-school-set-homeschool-example-humanity"
+      }
+    ],
+    "score": 3,
+    "customHook": "China mum locks girl at home over ‘unfriendly’ school to set ‘homeschool.",
+    "hasImage": true,
+    "pubDate": "2026-12-05T06:31:10.876267Z"
+  },
+  {
+    "id": "gh-267539208",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "The biggest revelations of Jensen Huang's week in Washington",
+    "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "The biggest revelations of Jensen Huang's week in Washington.",
+    "hasImage": true,
+    "pubDate": "2026-12-05T06:31:10.316974Z"
+  },
+  {
+    "id": "gh-958578370",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Huang said 'I do not recall' 138 times in closed-door testimony",
+    "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+    "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Huang said 'I do not recall' 138 times in closed-door testimony.",
+    "hasImage": true,
+    "pubDate": "2026-12-05T06:31:10.316213Z"
+  },
+  {
     "id": "gh-746635130",
     "source": "Japan Today",
     "region": "Global",
