@@ -1,5 +1,95 @@
 [
   {
+    "id": "gh-451563457",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "U.S. Army executes Fort Hood shooter Nidal Hasan by firing squad",
+    "summary": "The execution followed Nidal Hasan's failed appeal to the U.S. Supreme Court and was carried out at Fort Hood, where he killed 13 people in 2009.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/06/world/crime-legal/us-executes-fort-hood-shooter-firing-squad/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/06/world/crime-legal/us-executes-fort-hood-shooter-firing-squad/"
+      }
+    ],
+    "score": 3,
+    "customHook": "U.S. Army executes Fort Hood shooter Nidal Hasan by firing squad.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T03:44:35.941430Z"
+  },
+  {
+    "id": "gh-727192011",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Philippines says China fired water cannon at ship in latest row",
+    "summary": "The confrontation occurred in waters off the northern coast of the Philippines' main island of Luzon, which is near Taiwan.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/philippines-china-water-cannon/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/philippines-china-water-cannon/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Philippines says China fired water cannon at ship in latest row.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T03:44:35.940438Z"
+  },
+  {
+    "id": "gh-621764766",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "China tunnel fire kills 26, world’s deadliest in years",
+    "summary": "Most of the dead were passengers on a bus behind a semitrailer that caught fire inside of the Jikeng tunnel, Chinese broadcaster CCTV has said.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-tunnel-fire-kills-26/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/china-tunnel-fire-kills-26/"
+      }
+    ],
+    "score": 3,
+    "customHook": "China tunnel fire kills 26, world’s deadliest in years.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T03:44:35.939864Z"
+  },
+  {
+    "id": "gh-573280799",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Manchester United end winless run after protest delays kickoff",
+    "summary": "The day began for United with the team effectively trapped inside their training HQ by around 100 protesters wearing black masks and face coverings.",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/06/soccer/manchester-united-end-winless-run/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/06/soccer/manchester-united-end-winless-run/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Manchester United end winless run after protest delays kickoff.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T03:44:35.938667Z"
+  },
+  {
+    "id": "gh-54071356",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "‘Mountain children need teachers’: ex-China programmer praised for teaching in rural village",
+    "summary": "A 40-year-old man who has spent the past seven years volunteering as a teacher in a mountainous village in southwestern China has become a social media sensation.\nThe story of the teacher, who goes by the pseudonym Daqiu, touched millions o",
+    "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3376997/mountain-children-need-teachers-ex-china-programmer-praised-teaching-rural-village",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3376997/mountain-children-need-teachers-ex-china-programmer-praised-teaching-rural-village"
+      }
+    ],
+    "score": 3,
+    "customHook": "‘Mountain children need teachers’: ex-China programmer praised for teaching in rural village.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T03:44:34.246828Z"
+  },
+  {
     "id": "gh-419853955",
     "source": "Japan Today",
     "region": "Global",
@@ -406,6 +496,10 @@
       {
         "label": "The Japan Times",
         "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/society/foreign-professional-visa-tighten/"
+      },
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/06/japan/politics/15-million-income-foreign-biz-managers/"
       }
     ],
     "score": 3,
