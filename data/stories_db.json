@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-867346053",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "KFC Japan starts Christmas early with new “Flying Christmas” menu, but is it a deal worth trying?",
+    "summary": "A new way to enjoy Christmas dinner in Japan. In Japan, Christmas dinner doesn&#8217;t necessarily mean roast turkey, glazed ham or a traditional festive feast. For millions of people, it means Kentucky Fried Chicken. The American fast-food",
+    "url": "https://soranews24.com/2026/12/06/kfc-japan-starts-christmas-early-with-new-flying-christmas-menu-but-is-it-really-a-great-deal/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/06/kfc-japan-starts-christmas-early-with-new-flying-christmas-menu-but-is-it-really-a-great-deal/"
+      }
+    ],
+    "score": 3,
+    "customHook": "KFC Japan starts Christmas early with new “Flying Christmas” menu, but is.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T21:10:35.894413Z"
+  },
+  {
+    "id": "gh-257126684",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+    "summary": " Large tornado devastated Siloam Springs, Arkansas, as storms, power outages and strong winds hit southern US  Nearly 5 million people are under a tornado watch on Sunday as a dangerous outbreak of severe weather unleashed intensely forcefu",
+    "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south"
+      }
+    ],
+    "score": 3,
+    "customHook": "Nearly 5 million under tornado watch in US amid severe weather in.",
+    "hasImage": false,
+    "pubDate": "2026-12-06T21:10:35.146339Z"
+  },
+  {
+    "id": "gh-579056411",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+    "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T21:10:35.037047Z"
+  },
+  {
+    "id": "gh-754146401",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+    "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "New Yorkers march to honour immigrant chef killed in subway attack.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T21:10:35.036163Z"
+  },
+  {
     "id": "gh-98864006",
     "source": "The Japan Times",
     "region": "Global",
