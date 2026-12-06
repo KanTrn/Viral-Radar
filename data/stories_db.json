@@ -1,5 +1,95 @@
 [
   {
+    "id": "gh-98864006",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "China’s top fund managers pivot beyond AI after painful reversal",
+    "summary": "Diversification, both within AI and beyond it, is the playbook for next year, according to four investment managers whose mainland-focused funds beat at least 90% of their peers.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/06/markets/china-fund-managers-ai-reversal/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/06/markets/china-fund-managers-ai-reversal/"
+      }
+    ],
+    "score": 3,
+    "customHook": "China’s top fund managers pivot beyond AI after painful reversal.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T12:57:04.898155Z"
+  },
+  {
+    "id": "gh-982731058",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+    "summary": "If he fails to form a government on Sunday, Eisenkot can request a 14-day extension from President Isaac Herzog.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T12:57:04.897470Z"
+  },
+  {
+    "id": "gh-309780917",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Police, relatives appeal for help nearly 9 years after murder of elderly couple in Ibaraki",
+    "summary": "Police and the son of a couple who were murdered in their home in Tsukuba, Ibaraki Prefecture, late on the night of Dec 31, 2017, or early in…",
+    "url": "https://japantoday.com/category/crime/police-relatives-appeal-for-help-nearly-9-years-after-murder-of-elderly-couple-in-ibaraki",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/crime/police-relatives-appeal-for-help-nearly-9-years-after-murder-of-elderly-couple-in-ibaraki"
+      }
+    ],
+    "score": 3,
+    "customHook": "Police, relatives appeal for help nearly 9 years after murder of elderly.",
+    "hasImage": false,
+    "pubDate": "2026-12-06T12:57:03.661249Z"
+  },
+  {
+    "id": "gh-835524831",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "100-meter tall Dragon Quest Slime and Final Fantasy Chocobo art appears in Japan [Video]",
+    "summary": "Two of the biggest stars of the fantasy RPG field make it really big in Yokohama. Sometimes, life imitates RPG video game art in some very awesome ways. This holiday season, the city of Yokohama’s Minato Mirai district is hosting Dragon Que",
+    "url": "https://soranews24.com/2026/12/06/100-meter-tall-dragon-quest-slime-and-final-fantasy-chocobo-art-appears-in-japan-video/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/06/100-meter-tall-dragon-quest-slime-and-final-fantasy-chocobo-art-appears-in-japan-video/"
+      }
+    ],
+    "score": 3,
+    "customHook": "100-meter tall Dragon Quest Slime and Final Fantasy Chocobo art appears in.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T12:57:02.930002Z"
+  },
+  {
+    "id": "gh-731562615",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese man, 92, honours late wife by selling books translated at her hospital bedside",
+    "summary": "A 92-year-old man has spent two decades selling books he wrote for his wife on the street, honouring her memory and moving many people to tears.\nRecently, an influencer posted a video of an elderly man selling books at a metro station in Gu",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377019/chinese-man-92-honours-late-wife-selling-books-translated-her-hospital-bedside",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377019/chinese-man-92-honours-late-wife-selling-books-translated-her-hospital-bedside"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese man, 92, honours late wife by selling books translated at her.",
+    "hasImage": true,
+    "pubDate": "2026-12-06T12:57:02.712353Z"
+  },
+  {
     "id": "gh-451563457",
     "source": "The Japan Times",
     "region": "Global",
