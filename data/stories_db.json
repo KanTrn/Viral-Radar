@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-90914478",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz, U.S. military says",
+    "summary": "The pilot was rescued and was \"in good condition,\" according to the U.S. military.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/07/world/us-f16-jet-strait-of-hormuz/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Another American aircraft brought down U.S. F-16 jet near Strait of Hormuz.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T03:03:32.060092Z"
+  },
+  {
+    "id": "gh-691571541",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "MI6 head warns Russia plans to ramp up disinformation in Europe",
+    "summary": "MI6 chief Blaise Metreweli has said Russia's renewed propaganda efforts would require a \"whole of society response.\"",
+    "url": "https://www.japantimes.co.jp/news/2026/12/07/world/mi6-russia-disinformation-europe/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/07/world/mi6-russia-disinformation-europe/"
+      }
+    ],
+    "score": 3,
+    "customHook": "MI6 head warns Russia plans to ramp up disinformation in Europe.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T03:03:32.059597Z"
+  },
+  {
+    "id": "gh-346278581",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Israeli military kills chief of Hamas’ armed wing in Gaza strike",
+    "summary": "The death of Nafiz Sobaih means Israel has now killed five heads of Hamas' military wing since its Oct. 7, 2023, attacks on Israel that triggered war.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israeli-military-hamas-chief-gaza/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/07/world/politics/israeli-military-hamas-chief-gaza/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Israeli military kills chief of Hamas’ armed wing in Gaza strike.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T03:03:32.059086Z"
+  },
+  {
+    "id": "gh-799919324",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Hiroshima marks 30th anniversary of A-Bomb Dome’s UNESCO listing",
+    "summary": "To maintain its appearance as it was at the time of the bombing of Hiroshima, the Atomic Bomb Dome has undergone preservation work five times.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/hiroshima-atomic-bomb-dome-world-heritage-listing-30-years/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/hiroshima-atomic-bomb-dome-world-heritage-listing-30-years/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Hiroshima marks 30th anniversary of A-Bomb Dome’s UNESCO listing.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T03:03:32.058605Z"
+  },
+  {
+    "id": "gh-732822826",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "How Warren Buffett made philanthropy the billionaire endgame",
+    "summary": "Warren Buffett, who died last week at the age of 96, donated more than $76 billion in shares of Berkshire Hathaway.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/07/warren-buffett-philanthropy-billionaire/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/07/warren-buffett-philanthropy-billionaire/"
+      }
+    ],
+    "score": 3,
+    "customHook": "How Warren Buffett made philanthropy the billionaire endgame.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T03:03:32.058100Z"
+  },
+  {
+    "id": "gh-863572797",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japanese school in Beijing holds ceremony for 50 year anniversary",
+    "summary": "About 450 people attended the event, held while relations between Japan and China remain strained.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/japanese-school-beijing-ceremony/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/japanese-school-beijing-ceremony/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japanese school in Beijing holds ceremony for 50 year anniversary.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T03:03:32.057708Z"
+  },
+  {
     "id": "gh-867346053",
     "source": "SoraNews24",
     "region": "Global",
