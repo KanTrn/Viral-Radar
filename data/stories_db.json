@@ -1,5 +1,185 @@
 [
   {
+    "id": "gh-474636273",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Osaka aquarium resumes public viewings of sea otters after 9 years",
+    "summary": "Having received four otters from Alaska, Kaiyukan was able to restart its sea otter display after it had ended in 2017.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/osaka-aquarium-sea-otters/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/osaka-aquarium-sea-otters/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Osaka aquarium resumes public viewings of sea otters after 9 years.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T14:48:08.427281Z"
+  },
+  {
+    "id": "gh-995108424",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Aid worker hopes court ruling on Sri Lankan detainee’s death will prevent recurrence",
+    "summary": "Ratnayake Liyanage Wishma Sandamali, 33, died while detained at an immigration facility in March 2021.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/crime-legal/sri-lankan-detainee-supporter/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/07/japan/crime-legal/sri-lankan-detainee-supporter/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Aid worker hopes court ruling on Sri Lankan detainee’s death will prevent.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T14:48:08.426608Z"
+  },
+  {
+    "id": "gh-213964667",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "LG Energy resumes some battery output after cyberattack",
+    "summary": "The company said it detected the attack in the early hours of Sunday and shut down worldwide operations immediately to prevent further damage.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/lg-energy-resumes-battery-output/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/lg-energy-resumes-battery-output/"
+      }
+    ],
+    "score": 3,
+    "customHook": "LG Energy resumes some battery output after cyberattack.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T14:48:08.425729Z"
+  },
+  {
+    "id": "gh-557692978",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Tech stocks dominate trading as Wall Street’s 23-hour day begins",
+    "summary": "Shares of Nvidia were the most active by trading value, followed by Micron Technology, Sandisk and Anthropic.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/07/markets/tech-stocks-wall-street-23hour/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Tech stocks dominate trading as Wall Street’s 23-hour day begins.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T14:48:08.424801Z"
+  },
+  {
+    "id": "gh-130524984",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Move over, 60cm egg tarts, half-metre milk tea cups are China’s latest viral food trend",
+    "summary": "A growing wave of oversized food is reshaping the eating and social habits of young consumers in China.\nIn November, a Haidilao hotpot restaurant in Wuhan, central China, launched an “ultra-long milk tea” served in a half-metre cup as long ",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377064/move-over-60cm-egg-tarts-half-metre-milk-tea-cups-are-chinas-latest-viral-food-trend",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377064/move-over-60cm-egg-tarts-half-metre-milk-tea-cups-are-chinas-latest-viral-food-trend"
+      }
+    ],
+    "score": 3,
+    "customHook": "Move over, 60cm egg tarts, half-metre milk tea cups are China’s latest.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T14:48:06.703881Z"
+  },
+  {
+    "id": "gh-342678141",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "First Thing: Gadi Eisenkot set to be Israel’s PM after claiming he has formed coalition",
+    "summary": " Former military chief will put proposed coalition to a vote in Knesset this week. Plus, find out about the Guardian’s 2026 charity appeal      Don’t already get First Thing in your inbox? Sign up here      Good morning. Gadi Eisenkot annou",
+    "url": "https://www.theguardian.com/us-news/2026/dec/07/first-thing-gadi-eisenkot-set-to-be-israel-pm-coalition-claim",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/07/first-thing-gadi-eisenkot-set-to-be-israel-pm-coalition-claim"
+      }
+    ],
+    "score": 3,
+    "customHook": "First Thing: Gadi Eisenkot set to be Israel’s PM after claiming he.",
+    "hasImage": false,
+    "pubDate": "2026-12-07T14:48:06.085587Z"
+  },
+  {
+    "id": "gh-807923141",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Meet the face behind a viral AI chatbot",
+    "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+    "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Meet the face behind a viral AI chatbot.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T14:48:06.020136Z"
+  },
+  {
+    "id": "gh-532417620",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "49ers win again as Patriots sweep Bills - NFL week 13",
+    "summary": "The San Francisco 49ers stand alone as the NFL pacesetters after the Buffalo Bills' win streak was halted on Sunday.",
+    "url": "https://www.bbc.co.uk/sport/american-football/articles/c6kgd9ey7j0xo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/sport/american-football/articles/c6kgd9ey7j0xo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "49ers win again as Patriots sweep Bills - NFL week 13.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T14:48:06.019173Z"
+  },
+  {
+    "id": "gh-564229640",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+    "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T14:48:06.018362Z"
+  },
+  {
+    "id": "gh-445866611",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+    "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+    "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "New stained-glass windows unveiled in Notre-Dame Cathedral.",
+    "hasImage": true,
+    "pubDate": "2026-12-07T14:48:05.537608Z"
+  },
+  {
     "id": "gh-90914478",
     "source": "The Japan Times",
     "region": "Global",
