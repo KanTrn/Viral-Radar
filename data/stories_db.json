@@ -1,5 +1,149 @@
 [
   {
+    "id": "gh-218649909",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Central Tokyo breaks annual rainfall record for first time in 88 years",
+    "summary": "The area logged 2,230 millimeters of rainfall, beating the 2,229.6 mm recorded in 1938 by a slim margin.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/tokyo-rainfall-record/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/tokyo-rainfall-record/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Central Tokyo breaks annual rainfall record for first time in 88 years.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T16:18:31.112569Z"
+  },
+  {
+    "id": "gh-936859154",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Ex-SDF member sentenced to death over 2018 police box attack",
+    "summary": "Prosecutors sought the death penalty for the ex-service member who fatally stabbed a police officer and shot dead a school security guard.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/crime-legal/ex-sdf-death-penalty-ruling/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/08/japan/crime-legal/ex-sdf-death-penalty-ruling/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Ex-SDF member sentenced to death over 2018 police box attack.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T16:18:31.111650Z"
+  },
+  {
+    "id": "gh-500166310",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan business failures up 14.6% in November",
+    "summary": "The figure went up for the first time in three months and hit the highest level for November since 2012.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/08/business-failures-up-november/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/08/business-failures-up-november/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan business failures up 14.6% in November.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T16:18:31.110320Z"
+  },
+  {
+    "id": "gh-257398167",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "‘Vivant’ sets Japanese box-office records with blockbuster opening",
+    "summary": "The film sequel to TBS' hit spy drama drew 3.58 million moviegoers in its weekend debut.",
+    "url": "https://www.japantimes.co.jp/culture/2026/12/08/entertainment-news/vivant-film-opening-weekend/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/culture/2026/12/08/entertainment-news/vivant-film-opening-weekend/"
+      }
+    ],
+    "score": 3,
+    "customHook": "‘Vivant’ sets Japanese box-office records with blockbuster opening.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T16:18:31.109189Z"
+  },
+  {
+    "id": "gh-396949318",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Second death in less than two weeks takes place at downtown Tokyo station as woman is struck by train",
+    "summary": "Woman’s death likely to intensify calls for additional safety equipment to be installed. In the early morning hours of December 8, for the second time in less than two weeks, a person was struck and killed by a train at Bakurocho Station in",
+    "url": "https://soranews24.com/2026/12/08/second-death-in-less-than-two-weeks-takes-place-at-downtown-tokyo-station-as-woman-is-struck-by-train/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/08/second-death-in-less-than-two-weeks-takes-place-at-downtown-tokyo-station-as-woman-is-struck-by-train/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Second death in less than two weeks takes place at downtown Tokyo.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T16:18:29.495205Z"
+  },
+  {
+    "id": "gh-897898650",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "No one happy with Japanese government’s proposal to “pay 10 million yen” for a third child",
+    "summary": "It’s kind of nice to see the country so united about something. On 27 November, the Population Strategy Headquarters, a group formed by the ruling Liberal Democratic Party to tackle the issues of Japan’s declining and aging population, fina",
+    "url": "https://soranews24.com/2026/12/09/no-one-happy-with-japanese-governments-proposal-to-pay-10-million-yen-for-a-third-child/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/09/no-one-happy-with-japanese-governments-proposal-to-pay-10-million-yen-for-a-third-child/"
+      }
+    ],
+    "score": 3,
+    "customHook": "No one happy with Japanese government’s proposal to “pay 10 million yen”.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T16:18:29.494139Z"
+  },
+  {
+    "id": "gh-49875449",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "'We cannot accept this' - Cousin of NYC subway attack victim decries assault",
+    "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was travelling home from work on 25 November when he was attacked by three young people on the train and platform.",
+    "url": "https://www.bbc.co.uk/news/videos/c6742vk2q898o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/c6742vk2q898o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "'We cannot accept this' - Cousin of NYC subway attack victim decries.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T16:18:28.633647Z"
+  },
+  {
+    "id": "gh-200640738",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "First far-right politician elected as German state premier since Nazi era – video",
+    "summary": " The AfD’s Ulrich Siegmund was elected as the Saxony-Anhalt premier on Tuesday. The 36-year-old former fragrance salesperson received 44 votes in the second round of a secret ballot, meaning several MPs from other parties defied their party",
+    "url": "https://www.theguardian.com/world/video/2026/dec/08/first-far-right-politician-elected-as-german-state-premier-since-nazi-era-video",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/video/2026/dec/08/first-far-right-politician-elected-as-german-state-premier-since-nazi-era-video"
+      }
+    ],
+    "score": 3,
+    "customHook": "First far-right politician elected as German state premier since Nazi era –.",
+    "hasImage": false,
+    "pubDate": "2026-12-08T16:18:28.213070Z"
+  },
+  {
     "id": "gh-105062253",
     "source": "UPI Odd News",
     "region": "Global",
@@ -244,6 +388,10 @@
       {
         "label": "Guardian Europe",
         "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
+      },
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
       }
     ],
     "score": 3,
