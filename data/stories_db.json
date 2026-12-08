@@ -1,5 +1,275 @@
 [
   {
+    "id": "gh-105062253",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Police warn of 7 cows on the loose on Prince Edward Island",
+    "summary": "  Police on Canada's Prince Edward Island are warning drivers to beware of seven loose cows that might find their way into traffic.",
+    "url": "https://www.upi.com/Odd_News/2026/12/07/canada-prince-edward-island-loose-cows/1211796663274/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/07/canada-prince-edward-island-loose-cows/1211796663274/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Police warn of 7 cows on the loose on Prince Edward Island.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T04:01:57.187273Z"
+  },
+  {
+    "id": "gh-16996627",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Look: Gas station's stolen dinosaur statue found at side of Wash. road",
+    "summary": "  A green dinosaur statue stolen from a Washington gas station was returned home after police found it at the side of a road.",
+    "url": "https://www.upi.com/Odd_News/2026/12/07/stolen-dinosaur-statue-sinclair-blaine-washington/9161796664579/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/07/stolen-dinosaur-statue-sinclair-blaine-washington/9161796664579/"
+      }
+    ],
+    "score": 4,
+    "customHook": "Look: Gas station's stolen dinosaur statue found at side of Wash. road.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T04:01:57.186635Z"
+  },
+  {
+    "id": "gh-188313905",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Lottery vending machine mistake earns Ohio man $484,145",
+    "summary": "  An Ohio man said a mistake at a lottery vending machine ended up earning him a jackpot worth $484,145 from an EZPlay game.",
+    "url": "https://www.upi.com/Odd_News/2026/12/07/lotto-Ohio-Lottery-vending-machine-mistake/2121796667907/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/07/lotto-Ohio-Lottery-vending-machine-mistake/2121796667907/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Lottery vending machine mistake earns Ohio man $484,145.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T04:01:57.185842Z"
+  },
+  {
+    "id": "gh-816377249",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Look: Lost stuffed animal put to work at North Dakota airport",
+    "summary": "  A child's lost stuffed toy became a viral star when a North Dakota airport put it to work while searching for its owner.",
+    "url": "https://www.upi.com/Odd_News/2026/12/07/bismark-airport-pinky-stuffed-otter/8611796668374/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/07/bismark-airport-pinky-stuffed-otter/8611796668374/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Look: Lost stuffed animal put to work at North Dakota airport.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T04:01:57.185170Z"
+  },
+  {
+    "id": "gh-869819392",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Ebola deaths reach three-month high as violence threatens Congo response",
+    "summary": "Renewed fighting in Congo has displaced more than 100,000 people and forced health teams to abandon or curtail operations in some areas.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/08/world/science-health/ebola-death-high-violence-congo/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/08/world/science-health/ebola-death-high-violence-congo/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Ebola deaths reach three-month high as violence threatens Congo response.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T04:01:57.081800Z"
+  },
+  {
+    "id": "gh-964423878",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Nvidia lawyer contradicts Huang by praising his ‘amazing’ memory",
+    "summary": "The Nvidia CEO had said \"I don't know\" or \"I don't recall\" over 200 times in response to legislators' questions just a day earlier.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/08/tech/nvidia-lawyer-huang-memory/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/08/tech/nvidia-lawyer-huang-memory/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Nvidia lawyer contradicts Huang by praising his ‘amazing’ memory.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T04:01:57.080377Z"
+  },
+  {
+    "id": "gh-77955944",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Nearly 80 soldiers killed in Somalia as clashes enter second day",
+    "summary": "Somalia's government forces lost nearly 80 soldiers and many remained trapped after clashes with fighters loyal to a former regional leader in the city of Baidoa, an army…",
+    "url": "https://japantoday.com/category/world/nearly-80-soldiers-killed-in-somalia-as-clashes-enter-second-day",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/world/nearly-80-soldiers-killed-in-somalia-as-clashes-enter-second-day"
+      }
+    ],
+    "score": 3,
+    "customHook": "Nearly 80 soldiers killed in Somalia as clashes enter second day.",
+    "hasImage": false,
+    "pubDate": "2026-12-08T04:01:55.638079Z"
+  },
+  {
+    "id": "gh-46161313",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Explore the sights of the Seto Inland Sea from a Shimanami Kurushima Strait Sightseeing Boat",
+    "summary": "Boat cruises in Ehime Prefecture have something for everyone, including big bridges, historical pirates, fortress remains, a shipyard, and whirlpools. There are plenty of ways to take in the wonders of Japan&#8217;s Seto Inland Sea, but we&",
+    "url": "https://soranews24.com/2026/12/08/explore-the-sights-of-the-seto-inland-sea-from-a-shimanami-kurushima-strait-sightseeing-boat/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/08/explore-the-sights-of-the-seto-inland-sea-from-a-shimanami-kurushima-strait-sightseeing-boat/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Explore the sights of the Seto Inland Sea from a Shimanami Kurushima.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T04:01:54.898189Z"
+  },
+  {
+    "id": "gh-949934740",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese youth embrace prenuptial agreements covering fidelity, housework, parenting",
+    "summary": "While China’s marriage rate has declined in recent years, more people are taking a rational approach to marriage. One sign of this is the growing number of couples signing prenuptial agreements.\nOnce associated mainly with celebrities and w",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377215/chinese-youth-embrace-prenuptial-agreements-covering-fidelity-housework-parenting",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377215/chinese-youth-embrace-prenuptial-agreements-covering-fidelity-housework-parenting"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese youth embrace prenuptial agreements covering fidelity, housework, parenting.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T04:01:54.714978Z"
+  },
+  {
+    "id": "gh-256529963",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
+    "summary": " This live blog is now closed.     Sign up for the Breaking News US email     Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
+      }
+    ],
+    "score": 3,
+    "customHook": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a.",
+    "hasImage": false,
+    "pubDate": "2026-12-08T04:01:54.109284Z"
+  },
+  {
+    "id": "gh-106541468",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "More than 25,000 teddy bears thrown onto ice at hockey game",
+    "summary": "The annual Calgary Hitmen tradition supports more than 55 local charities, with players set to help deliver the donated toys this week.",
+    "url": "https://www.bbc.co.uk/news/videos/ckj05vgyjy0jo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/ckj05vgyjy0jo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "More than 25,000 teddy bears thrown onto ice at hockey game.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T04:01:54.027529Z"
+  },
+  {
+    "id": "gh-120804436",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if.",
+    "hasImage": true,
+    "pubDate": "2026-12-08T04:01:54.025758Z"
+  },
+  {
+    "id": "gh-381282331",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
+    "summary": " Ukrainian president warned Russia wants to ‘destroy’ Britain’s financial markets ahead of his meeting at No 10   Zelenskyy  said Ukraine has not let its moral standards slip in the way Russia had during the war. He said:  We have not becom",
+    "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+      }
+    ],
+    "score": 3,
+    "customHook": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets.",
+    "hasImage": false,
+    "pubDate": "2026-12-08T04:01:53.612671Z"
+  },
+  {
+    "id": "gh-335535954",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
+    "summary": " Investigation launched as police search for Jessica Lancini, 44, who escaped Haren prison in Brussels on Sunday  An investigation has been launched after a woman serving 30 years for the murder of her husband escaped a prison in Belgium by",
+    "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
+      }
+    ],
+    "score": 3,
+    "customHook": "Belgian woman who killed her husband escapes prison by swapping clothes with.",
+    "hasImage": false,
+    "pubDate": "2026-12-08T04:01:53.611012Z"
+  },
+  {
+    "id": "gh-290312049",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
+    "summary": " Defence secretary also says missile package for Ukraine is direct response to Putin’s attempts to divide Kyiv’s allies  Andy Burnham must be at the G20 despite Donald Trump’s invitation to Vladimir Putin and exclusion of Ukraine, Wes Stree",
+    "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
+      }
+    ],
+    "score": 3,
+    "customHook": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy.",
+    "hasImage": false,
+    "pubDate": "2026-12-08T04:01:53.610306Z"
+  },
+  {
     "id": "gh-474636273",
     "source": "The Japan Times",
     "region": "Global",
