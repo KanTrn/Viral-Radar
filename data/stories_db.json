@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-372828175",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Lack of pocket change inspires $50,000 lottery win",
+    "summary": "  A Maryland man said a lottery purchase inspired by his lack of pocket change wound up earning him a $50,000 prize.",
+    "url": "https://www.upi.com/Odd_News/2026/12/08/lotto-maryland-lottery-pocket-change/2741796750878/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/08/lotto-maryland-lottery-pocket-change/2741796750878/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Lack of pocket change inspires $50,000 lottery win.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T02:19:13.811663Z"
+  },
+  {
+    "id": "gh-846975696",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Without Ocasio-Cortez, U.S. progressives scramble to find a 2028 presidential candidate",
+    "summary": "Alexandria Ocasio-Cortez, a star of the Democratic Party's left wing, said she will run for retiring Sen. Chuck Schumer's New York seat in 2028.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/ocasio-cortez-progressives-2028-candidate/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/09/world/politics/ocasio-cortez-progressives-2028-candidate/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Without Ocasio-Cortez, U.S. progressives scramble to find a 2028 presidential candidate.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T02:19:13.764219Z"
+  },
+  {
+    "id": "gh-445160824",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Ahead of 130th anniversary in 2027, March 22 designated as\n “The Japan Times Founding Day”",
+    "summary": "The Japan Times Ltd. (chairperson, publisher and president: Minako Suematsu) is pleased to announce that in anticipation of its 130th anniversary in 2027, March 22 — the day of its initial publication — has been officially certified and reg",
+    "url": "https://www.japantimes.co.jp/press/2026/12/09/march-22-the-japan-times-founding-day/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/press/2026/12/09/march-22-the-japan-times-founding-day/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Ahead of 130th anniversary in 2027, March 22 designated as “The Japan.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T02:19:13.762890Z"
+  },
+  {
+    "id": "gh-177371531",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Japan’s fried tofu noodle broth ice cream is here, but how does it taste? [Taste test]",
+    "summary": "Donbei Fried Tofu-style Ice Cream is ready for its SoraNews24 close-up/eat-up. Usually, receiving a box in the mail with the message “Here’s some free ice cream for you!” should fill a person with unmitigated joy. However, our emotions were",
+    "url": "https://soranews24.com/2026/12/09/japans-fried-tofu-noodle-broth-ice-cream-is-here-but-how-does-it-taste-taste-test/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/09/japans-fried-tofu-noodle-broth-ice-cream-is-here-but-how-does-it-taste-taste-test/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan’s fried tofu noodle broth ice cream is here, but how does.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T02:19:12.379279Z"
+  },
+  {
+    "id": "gh-326409905",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+    "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+    "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Batman and Daredevil comic book author Frank Miller dies at 69.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T02:19:11.495956Z"
+  },
+  {
+    "id": "gh-705749377",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+    "summary": " German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-Anhalt     Far-right politician elected as German state premier for first time since 1945      Berlin correspondent    As well",
+    "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+      }
+    ],
+    "score": 3,
+    "customHook": "Far-right takes power in German state for first time since second world.",
+    "hasImage": false,
+    "pubDate": "2026-12-09T02:19:11.309958Z"
+  },
+  {
     "id": "gh-218649909",
     "source": "The Japan Times",
     "region": "Global",
