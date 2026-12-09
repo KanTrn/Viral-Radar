@@ -1,5 +1,149 @@
 [
   {
+    "id": "gh-876195977",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "JR East to introduce self-driving trains by 2035",
+    "summary": "The company plans to roll out driverless trains on Tokyo's Yamanote Line and Joetsu Shinkansen, amid a smaller labor pool.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/jr-east-driverless-trains/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/09/companies/jr-east-driverless-trains/"
+      }
+    ],
+    "score": 3,
+    "customHook": "JR East to introduce self-driving trains by 2035.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T16:02:04.768576Z"
+  },
+  {
+    "id": "gh-367154033",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "System failures disrupt flights at multiple airports in Japan",
+    "summary": "Japan Airlines canceled more than 80 flights, with thousands of travelers affected.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/jal-ana-system-glitch/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/09/japan/jal-ana-system-glitch/"
+      }
+    ],
+    "score": 3,
+    "customHook": "System failures disrupt flights at multiple airports in Japan.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T16:02:04.767328Z"
+  },
+  {
+    "id": "gh-65933821",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Kyoto officially approves dual pricing on buses, tourists to pay more to combat overtourism",
+    "summary": "New two-tiered pricing system will have tourists paying 1.8 times the fare paid by local residents. Last week, Kyoto revealed that it had submitted a proposal to raise fares for non-locals on its municipal buses, and now, following a plenar",
+    "url": "https://soranews24.com/2026/12/09/kyoto-officially-approves-dual-pricing-on-buses-tourists-to-pay-more-to-combat-overtourism/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/09/kyoto-officially-approves-dual-pricing-on-buses-tourists-to-pay-more-to-combat-overtourism/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Kyoto officially approves dual pricing on buses, tourists to pay more to.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T16:02:02.550083Z"
+  },
+  {
+    "id": "gh-947309591",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Muji now sells canned cocktails in Japan, and mocktail versions of them too [Taste test]",
+    "summary": "Mujirushi Ryohin gets a few steps closer to selling everything imaginable. Mujirushi Ryohin, or Mujirushi for short, or Muji for really short, is a Japanese lifestyle brand that really lives up to that sector&#8217;s name. While the chain’s",
+    "url": "https://soranews24.com/2026/12/10/muji-now-sells-canned-cocktails-in-japan-and-mocktail-versions-of-them-too-taste-test/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/10/muji-now-sells-canned-cocktails-in-japan-and-mocktail-versions-of-them-too-taste-test/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Muji now sells canned cocktails in Japan, and mocktail versions of them.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T16:02:02.548982Z"
+  },
+  {
+    "id": "gh-469615513",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "China self-taught mechanic builds 63 ‘robot sons’ that can paint, climb walls, pull rickshaws",
+    "summary": "A man from northern China has earned the nickname “Robot Dad” for handcrafting 63 robots, whom he affectionately calls his “sons.”\nWu Yulu, 64, is a farmer living in Beijing. He has only a primary-school education and, with his wife, two so",
+    "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3377385/china-self-taught-mechanic-builds-63-robot-sons-can-paint-climb-walls-pull-rickshaws",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3377385/china-self-taught-mechanic-builds-63-robot-sons-can-paint-climb-walls-pull-rickshaws"
+      }
+    ],
+    "score": 3,
+    "customHook": "China self-taught mechanic builds 63 ‘robot sons’ that can paint, climb walls.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T16:02:02.384850Z"
+  },
+  {
+    "id": "gh-709166856",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "From DC to Marvel: Inside Frank Miller's comic book career",
+    "summary": "The acclaimed cartoonist and comic book writer who wrote stories for the Batman and Daredevil series has died aged 69.",
+    "url": "https://www.bbc.co.uk/news/videos/ckvg2zrz841jo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/ckvg2zrz841jo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "From DC to Marvel: Inside Frank Miller's comic book career.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T16:02:01.685282Z"
+  },
+  {
+    "id": "gh-577130383",
+    "source": "Notes From Poland",
+    "region": "Global",
+    "title": "Court dismisses Polish PM’s lawsuit against newspaper that added Russian “Z” symbol to his image",
+    "summary": "Donald Tusk sued Tomasz Sakiewicz, the editor of Gazeta Polska Codziennie, over the newspaper's cover image.",
+    "url": "https://notesfrompoland.com/2026/12/09/court-dismisses-polish-pms-lawsuit-against-newspaper-that-added-russian-z-symbol-to-his-image/",
+    "links": [
+      {
+        "label": "Notes From Poland",
+        "url": "https://notesfrompoland.com/2026/12/09/court-dismisses-polish-pms-lawsuit-against-newspaper-that-added-russian-z-symbol-to-his-image/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Court dismisses Polish PM’s lawsuit against newspaper that added Russian “Z” symbol.",
+    "hasImage": false,
+    "pubDate": "2026-12-09T16:02:01.545389Z"
+  },
+  {
+    "id": "gh-633821419",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+    "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Estonia questions whether Nato ready to fend off Russian threat by 2030.",
+    "hasImage": true,
+    "pubDate": "2026-12-09T16:02:01.319576Z"
+  },
+  {
     "id": "gh-372828175",
     "source": "UPI Odd News",
     "region": "Global",
