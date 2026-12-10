@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-741506201",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Accidental click on online lottery game leads to $100,000 win",
+    "summary": "  A Michigan woman said a slip of her finger while playing an online lottery game led to her winning a $100,000 prize during her lunch break.",
+    "url": "https://www.upi.com/Odd_News/2026/12/10/lotto-michigan-lottery-online-game-accidental-click/8491796925271/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/10/lotto-michigan-lottery-online-game-accidental-click/8491796925271/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Accidental click on online lottery game leads to $100,000 win.",
+    "hasImage": true,
+    "pubDate": "2026-12-10T23:48:17.947938Z"
+  },
+  {
+    "id": "gh-125560680",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Tokyo police raid homes of Myanmar protesters",
+    "summary": "The searches were conducted between Nov. 19 and 20 based on allegations that the three had insulted Myanmar President Min Aung Hlaing.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/10/japan/crime-legal/myanmar-protesters-tokyo-raid/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Tokyo police raid homes of Myanmar protesters.",
+    "hasImage": true,
+    "pubDate": "2026-12-10T23:48:17.839690Z"
+  },
+  {
+    "id": "gh-793698289",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "North Korea fires ballistic missiles for second straight day, Seoul says",
+    "summary": "Thursday's launches came just a day after a similar set of missiles were fired by Pyongyang.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/10/asia-pacific/politics/north-korea-missiles-seoul-military/"
+      }
+    ],
+    "score": 3,
+    "customHook": "North Korea fires ballistic missiles for second straight day, Seoul says.",
+    "hasImage": true,
+    "pubDate": "2026-12-10T23:48:17.839028Z"
+  },
+  {
+    "id": "gh-573627161",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+    "summary": " Russia’s president is facing questions from the media in televised event that often runs for hours  Meanwhile, just as the Q&amp;A session gets under way, we are getting the news that a  ⁠Russian court sentenced Oleg Roldugin, an ⁠investig",
+    "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+      }
+    ],
+    "score": 3,
+    "customHook": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news.",
+    "hasImage": false,
+    "pubDate": "2026-12-10T23:48:14.881369Z"
+  },
+  {
     "id": "gh-82424906",
     "source": "The Japan Times",
     "region": "Global",
