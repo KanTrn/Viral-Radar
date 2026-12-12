@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-890993245",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Anthony Joshua and Tyson Fury head into uncertain futures after blockbuster clash",
+    "summary": "This was the richest fight in British boxing history, with Fury and Joshua sharing a reported purse of £150 million ($195 million).",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/joshua-fury-ponder-future/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/13/more-sports/joshua-fury-ponder-future/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Anthony Joshua and Tyson Fury head into uncertain futures after blockbuster clash.",
+    "hasImage": true,
+    "pubDate": "2026-12-12T23:45:27.685089Z"
+  },
+  {
+    "id": "gh-172818098",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Catalan separatist leader returns to Spain after nine years in exile",
+    "summary": " Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters  Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exile an",
+    "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
+      }
+    ],
+    "score": 3,
+    "customHook": "Catalan separatist leader returns to Spain after nine years in exile.",
+    "hasImage": false,
+    "pubDate": "2026-12-12T23:45:25.453924Z"
+  },
+  {
+    "id": "gh-743773500",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+    "summary": "Jessica Lancini, who was serving 30 years for the murder, has been on the run since Sunday.",
+    "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "A woman who killed her husband escaped jail by impersonating her daughter..",
+    "hasImage": true,
+    "pubDate": "2026-12-12T23:45:25.384442Z"
+  },
+  {
+    "id": "gh-884079268",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+    "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+    "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Ex-Catalan president renews independence call after returning to Spain from exile.",
+    "hasImage": true,
+    "pubDate": "2026-12-12T23:45:25.383465Z"
+  },
+  {
     "id": "gh-340562041",
     "source": "UPI Odd News",
     "region": "Global",
