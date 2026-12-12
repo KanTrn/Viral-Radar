@@ -1,5 +1,149 @@
 [
   {
+    "id": "gh-340562041",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Owl attacks continue in Massachusetts despite bird capture",
+    "summary": "  Animal control officials in Massachusetts said swooping owl attacks have continued, despite the capture of what was believed to be the perpetrator.",
+    "url": "https://www.upi.com/Odd_News/2026/12/11/swooping-owl-attacks-continue-brookline-massachusetts/7401797007636/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/11/swooping-owl-attacks-continue-brookline-massachusetts/7401797007636/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Owl attacks continue in Massachusetts despite bird capture.",
+    "hasImage": true,
+    "pubDate": "2026-12-12T07:01:13.249545Z"
+  },
+  {
+    "id": "gh-167266349",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Look: 'Slow reader' returns book to Mass. library after 43 years",
+    "summary": "  A book was returned to a Massachusetts library 43 years past its due date, along with a note explaining the borrower was \"a slow reader.\"",
+    "url": "https://www.upi.com/Odd_News/2026/12/11/burlington-public-library-overdue-book/5591797011111/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/11/burlington-public-library-overdue-book/5591797011111/"
+      }
+    ],
+    "score": 4,
+    "customHook": "Look: 'Slow reader' returns book to Mass. library after 43 years.",
+    "hasImage": true,
+    "pubDate": "2026-12-12T07:01:13.248478Z"
+  },
+  {
+    "id": "gh-715706551",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Look: California man's 8.7-inch arm hair is the longest in the world",
+    "summary": "  A California man earned an unusual Guinness World Records title when one of his arm hairs was measured at a length of 8.7 inches.",
+    "url": "https://www.upi.com/Odd_News/2026/12/11/guinness-world-records-longest-arm-hair/2271797012133/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/11/guinness-world-records-longest-arm-hair/2271797012133/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Look: California man's 8.7-inch arm hair is the longest in the world.",
+    "hasImage": true,
+    "pubDate": "2026-12-12T07:01:13.247384Z"
+  },
+  {
+    "id": "gh-708166137",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "France to exhume remains of William the Conqueror in 2027",
+    "summary": "The examination will mark 1,000 years since the birth of the man whose conquest made him the first Norman king of England.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/12/world/science-health/france-exhume-william-the-conqueror/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/12/world/science-health/france-exhume-william-the-conqueror/"
+      }
+    ],
+    "score": 3,
+    "customHook": "France to exhume remains of William the Conqueror in 2027.",
+    "hasImage": true,
+    "pubDate": "2026-12-12T07:01:13.123263Z"
+  },
+  {
+    "id": "gh-896019145",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Anthony Joshua outlasts Tyson Fury as ‘Battle of Britain’ fails to live up to hype",
+    "summary": "Joshua's dominance looked emphatic, despite the pair grappling and clinching around the ring for most of the 12 rounds.",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/12/more-sports/anthony-joshua-beats-tyson-fury/"
+      }
+    ],
+    "score": 4,
+    "customHook": "Anthony Joshua outlasts Tyson Fury as ‘Battle of Britain’ fails to live.",
+    "hasImage": true,
+    "pubDate": "2026-12-12T07:01:13.121896Z"
+  },
+  {
+    "id": "gh-872274717",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+    "summary": " Last-minute legal action failed to block closing of loophole in 2018 Farm Act that permitted sale of THC products  A  federal ban  took effect on Friday that outlaws the sale of hemp-derived products such as gummies and beverages infused w",
+    "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products"
+      }
+    ],
+    "score": 3,
+    "customHook": "Federal ban on hemp-derived products throws THC edibles and beverage industry into.",
+    "hasImage": false,
+    "pubDate": "2026-12-12T07:01:11.068229Z"
+  },
+  {
+    "id": "gh-611036888",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+    "summary": " Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage     Four killed in suspected car bombing in central Kyiv      Pivoting to Ukraine, the office of the country’s prosecutor genera",
+    "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+      }
+    ],
+    "score": 3,
+    "customHook": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in.",
+    "hasImage": false,
+    "pubDate": "2026-12-12T07:01:10.615856Z"
+  },
+  {
+    "id": "gh-958335651",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+    "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+    "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in.",
+    "hasImage": true,
+    "pubDate": "2026-12-12T07:01:10.515725Z"
+  },
+  {
     "id": "gh-507910808",
     "source": "The Japan Times",
     "region": "Global",
