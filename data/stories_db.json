@@ -1,5 +1,149 @@
 [
   {
+    "id": "gh-71042398",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Surging Niners beat Rams to clinch NFC West crown",
+    "summary": "The host Niners stretched their win streak to six games, improving to an NFL-best 12-1 to claim the NFC West division title.",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/niners-clinch-playoff-spot-nfl/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/14/more-sports/niners-clinch-playoff-spot-nfl/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Surging Niners beat Rams to clinch NFC West crown.",
+    "hasImage": true,
+    "pubDate": "2026-12-14T04:09:41.411665Z"
+  },
+  {
+    "id": "gh-838941600",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "What to expect from this week’s G20 summit",
+    "summary": "The meetings will unfold against an unsettled geopolitical backdrop, from wars in Ukraine and Iran to the widening scandal involving Nvidia.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/14/world/politics/what-to-expect-g20-summit/"
+      }
+    ],
+    "score": 3,
+    "customHook": "What to expect from this week’s G20 summit.",
+    "hasImage": true,
+    "pubDate": "2026-12-14T04:09:41.410215Z"
+  },
+  {
+    "id": "gh-896798449",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Global trade chases AI demand with Suez transits nearing normal",
+    "summary": "Container shipping traffic in the Suez Canal has nearly returned to levels seen before Houthi attacks in late 2023.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/"
+      }
+    ],
+    "score": 4,
+    "customHook": "Global trade chases AI demand with Suez transits nearing normal.",
+    "hasImage": true,
+    "pubDate": "2026-12-14T04:09:41.408733Z"
+  },
+  {
+    "id": "gh-170794572",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+    "summary": " US president says of Ukraine counterpart not being invited: ‘Russia’s a member of the G20, Zelenskyy’s not’  Vladimir Putin will attend the G20 summit by video link, the Kremlin has confirmed, as Donald Trump prepares to host a gathering i",
+    "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump"
+      }
+    ],
+    "score": 3,
+    "customHook": "Putin to join G20 by video link, says Kremlin, as Trump prepares.",
+    "hasImage": false,
+    "pubDate": "2026-12-14T04:09:39.026339Z"
+  },
+  {
+    "id": "gh-418346737",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "Asian communities grapple with what ‘justice for Jacky’ actually looks like",
+    "summary": " Some are calling for more police, while others are urging community investment to tackle the root of anti-Asian hate  In many ways, the past two weekends of protests have been reminiscent of  weekends during the Covid-19 pandemic . Thousan",
+    "url": "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/13/justice-for-jacky-jie-cai-liang-asian-hate"
+      }
+    ],
+    "score": 3,
+    "customHook": "Asian communities grapple with what ‘justice for Jacky’ actually looks like.",
+    "hasImage": false,
+    "pubDate": "2026-12-14T04:09:39.024739Z"
+  },
+  {
+    "id": "gh-172435904",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+    "summary": " Three days of mourning declared after fatal blast at explosives factory near Belgrade injured more than 1,700  Some 240 people remain hospitalised, said Zlatibor Lončar, Serbia’s outgoing health minister.  Amid streets and yards filled wit",
+    "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+      }
+    ],
+    "score": 3,
+    "customHook": "Death toll rises to 13 as Serbia seeks causes of deadly blast.",
+    "hasImage": false,
+    "pubDate": "2026-12-14T04:09:38.637094Z"
+  },
+  {
+    "id": "gh-314746899",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+    "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+    "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Smoke rises from site of Serbia blast as cause remains unclear.",
+    "hasImage": true,
+    "pubDate": "2026-12-14T04:09:38.419784Z"
+  },
+  {
+    "id": "gh-894387669",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Serbia explosion death toll rises to 14 as thousands still displaced.",
+    "hasImage": true,
+    "pubDate": "2026-12-14T04:09:38.418699Z"
+  },
+  {
     "id": "gh-621313187",
     "source": "The Japan Times",
     "region": "Global",
