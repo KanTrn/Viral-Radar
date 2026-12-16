@@ -1,5 +1,275 @@
 [
   {
+    "id": "gh-854593361",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan unicorn’s 80% valuation cut is a lesson on the power of AI",
+    "summary": "SmartNews' shrinking market value underscores how generative AI is rewiring the global economy and upending entire industries.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/16/companies/smartnews-valuation-ai-power/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/16/companies/smartnews-valuation-ai-power/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan unicorn’s 80% valuation cut is a lesson on the power of.",
+    "hasImage": true,
+    "pubDate": "2026-12-16T07:53:26.805808Z"
+  },
+  {
+    "id": "gh-395641122",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Xi finds opening among U.S. allies in strategy to shape AI rules",
+    "summary": "At the Group of 20 summit, the Chinese president invited countries to participate in China's organization to promote AI development and governance.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/16/asia-pacific/politics/china-xi-us-allies-ai-rules/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Xi finds opening among U.S. allies in strategy to shape AI rules.",
+    "hasImage": true,
+    "pubDate": "2026-12-16T07:53:26.803870Z"
+  },
+  {
+    "id": "gh-437241907",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Nearly half of municipalities welcome new disaster alerts, survey shows",
+    "summary": "A combined 49% of respondents said changes introduced in May have made it \"much easier\" or \"somewhat easier\" to respond to various types of disasters.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/japan-disaster-alerts/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/16/japan/japan-disaster-alerts/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Nearly half of municipalities welcome new disaster alerts, survey shows.",
+    "hasImage": true,
+    "pubDate": "2026-12-16T07:53:26.802087Z"
+  },
+  {
+    "id": "gh-417194457",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Putin’s road to victory runs through the Mar-a-Lago G20",
+    "summary": "Moscow is dangling superficial gestures — like holiday ceasefires and reconstruction deals — to keep Trump engaged while rejecting real peace.",
+    "url": "https://www.japantimes.co.jp/commentary/2026/12/16/world/putins-g20-victory/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/commentary/2026/12/16/world/putins-g20-victory/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Putin’s road to victory runs through the Mar-a-Lago G20.",
+    "hasImage": true,
+    "pubDate": "2026-12-16T07:53:26.800077Z"
+  },
+  {
+    "id": "gh-438764464",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Park24 CEO to resign in January over Times Car cyberattack",
+    "summary": "A cyberattack at Times Car in September led to the breach of over 6.6 million user accounts, including 1.46 million people's driver's license photos.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/16/companies/times-car-president-resigns-cyberattacks/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/16/companies/times-car-president-resigns-cyberattacks/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Park24 CEO to resign in January over Times Car cyberattack.",
+    "hasImage": true,
+    "pubDate": "2026-12-16T07:53:26.797623Z"
+  },
+  {
+    "id": "gh-448021980",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Bodies of four miners found from at least 50 trapped in Indian coal mine",
+    "summary": "Rescuers have found four bodies in a coal mine in eastern India, where an explosion two days ago trapped at least 50 miners, an official said, taking the…",
+    "url": "https://japantoday.com/category/world/bodies-of-four-miners-found-from-at-least-50-trapped-in-indian-coal-mine",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/world/bodies-of-four-miners-found-from-at-least-50-trapped-in-indian-coal-mine"
+      }
+    ],
+    "score": 3,
+    "customHook": "Bodies of four miners found from at least 50 trapped in Indian.",
+    "hasImage": false,
+    "pubDate": "2026-12-16T07:53:25.625648Z"
+  },
+  {
+    "id": "gh-84679231",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Bodies of man, teenage girl found in apartment bathroom in apparent joint suicide",
+    "summary": "The bodies of a 17-year-old high school girl and a 22-year-old man were found in the bathroom of an apartment in Tokyo on Tuesday, in what police believe…",
+    "url": "https://japantoday.com/category/national/Bodies-of-man-teenage-girl-found-in-apartment-bathroom-in-apparent-joint-suicide",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/national/Bodies-of-man-teenage-girl-found-in-apartment-bathroom-in-apparent-joint-suicide"
+      }
+    ],
+    "score": 3,
+    "customHook": "Bodies of man, teenage girl found in apartment bathroom in apparent joint.",
+    "hasImage": false,
+    "pubDate": "2026-12-16T07:53:25.622986Z"
+  },
+  {
+    "id": "gh-972823055",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "New Japanese train station clock will wake you up with a departure melody",
+    "summary": "Surprisingly, this alarm clock doesn&#8217;t have the same sort of punctuality as a Japanese train. One of the charming details you’re bound to encounter while hopping on and off trains in central Tokyo is the station clock. These handy tim",
+    "url": "https://soranews24.com/2026/12/16/new-japanese-train-station-clock-will-wake-you-up-with-a-departure-melody/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/16/new-japanese-train-station-clock-will-wake-you-up-with-a-departure-melody/"
+      }
+    ],
+    "score": 3,
+    "customHook": "New Japanese train station clock will wake you up with a departure.",
+    "hasImage": true,
+    "pubDate": "2026-12-16T07:53:24.940319Z"
+  },
+  {
+    "id": "gh-295244382",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Tokyo’s beloved Little Curry Shop miraculously reopens two weeks after shutting down",
+    "summary": "It’s a Christmas curry miracle! Part of the spice of life in Tokyo disappeared on November 27 with the closure of Little Curry Shop. Located in the downtown Shin Okubo neighborhood, this restaurant had been serving up plates of curry rice f",
+    "url": "https://soranews24.com/2026/12/16/tokyos-beloved-little-curry-shop-miraculously-reopens-two-weeks-after-shutting-down/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/16/tokyos-beloved-little-curry-shop-miraculously-reopens-two-weeks-after-shutting-down/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Tokyo’s beloved Little Curry Shop miraculously reopens two weeks after shutting down.",
+    "hasImage": true,
+    "pubDate": "2026-12-16T07:53:24.938458Z"
+  },
+  {
+    "id": "gh-458570265",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "$1.14tn defense bill fails to pass House after group of Republicans refuses to sign on",
+    "summary": " Failure could mean that must-pass defense bill legislation might not be approved for first time in 65 years  Republican infighting has thrown passage of a colossal $1.14tn defense bill into jeopardy, after a failed vote on Tuesday raised t",
+    "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/15/house-defense-bill-iran"
+      }
+    ],
+    "score": 3,
+    "customHook": "$1.14tn defense bill fails to pass House after group of Republicans refuses.",
+    "hasImage": false,
+    "pubDate": "2026-12-16T07:53:24.225980Z"
+  },
+  {
+    "id": "gh-460968593",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+    "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+    "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Trump agrees to answer questions under oath in BBC defamation lawsuit.",
+    "hasImage": true,
+    "pubDate": "2026-12-16T07:53:24.149719Z"
+  },
+  {
+    "id": "gh-712904804",
+    "source": "Notes From Poland",
+    "region": "Global",
+    "title": "Portrait by famous Polish artist that disappeared for decades sells for 3.1m zloty",
+    "summary": "The work by Stanisław Wyspiański became embroiled in a lengthy legal dispute between its owner and Poland's culture ministry.",
+    "url": "https://notesfrompoland.com/2026/12/15/portrait-by-famous-polish-artist-that-disappeared-for-decades-sells-for-3-1m-zloty/",
+    "links": [
+      {
+        "label": "Notes From Poland",
+        "url": "https://notesfrompoland.com/2026/12/15/portrait-by-famous-polish-artist-that-disappeared-for-decades-sells-for-3-1m-zloty/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Portrait by famous Polish artist that disappeared for decades sells for 3.1m.",
+    "hasImage": false,
+    "pubDate": "2026-12-16T07:53:24.104879Z"
+  },
+  {
+    "id": "gh-205930075",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
+    "summary": " The PM’s line at the G20 was reassurance on western goals, in terms already used by the head of MI6 and Nato     Andy Burnham insists he took firm line on Russia at G20 despite ‘strategic defeat’ row     Andy Burnham had intended to arrive",
+    "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato"
+      }
+    ],
+    "score": 3,
+    "customHook": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he.",
+    "hasImage": false,
+    "pubDate": "2026-12-16T07:53:23.946912Z"
+  },
+  {
+    "id": "gh-495591345",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+    "summary": " White House publishes declaration after photo of Marco Rubio and JD Vance with Russian foreign minister Sergei Lavrov sparks criticisms  The White House has published a 3,000-word declaration from the G20 leaders summit which made no menti",
+    "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+      }
+    ],
+    "score": 3,
+    "customHook": "G20 declaration makes no mention of Ukraine war after Lavrov controversy.",
+    "hasImage": false,
+    "pubDate": "2026-12-16T07:53:23.943880Z"
+  },
+  {
+    "id": "gh-168824406",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+    "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does.",
+    "hasImage": true,
+    "pubDate": "2026-12-16T07:53:23.803667Z"
+  },
+  {
     "id": "gh-866194621",
     "source": "UPI Odd News",
     "region": "Global",
