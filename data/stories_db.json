@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-674051876",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Overdue book returned to Maine library after nearly 20 years",
+    "summary": "  A public library in Maine said there will be no late fees levied against the patron who recently returned a book that was nearly 20 years overdue.",
+    "url": "https://www.upi.com/Odd_News/2026/12/17/turner-public-library-overdue/9971797529687/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/17/turner-public-library-overdue/9971797529687/"
+      }
+    ],
+    "score": 4,
+    "customHook": "Overdue book returned to Maine library after nearly 20 years.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T19:33:43.823231Z"
+  },
+  {
+    "id": "gh-346145533",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Here's what's next for Trump after the House overrides his Epstein veto",
+    "summary": "The US House of Representatives has voted 415-5 to block President Donald Trump's veto of a bill to release more Epstein files. The BBC's North America editor Sarah Smith explains.",
+    "url": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Here's what's next for Trump after the House overrides his Epstein veto.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T19:33:40.862519Z"
+  },
+  {
+    "id": "gh-317584765",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – as it happened",
+    "summary": " Package includes ban on Russian athletes at sporting events on EU soil and sanctions additional 115 entities and individuals   Ukraine’s Zelenskyy also just posted a short readout from his talks with EU leaders this morning.   On  his Tele",
+    "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+      }
+    ],
+    "score": 3,
+    "customHook": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels –.",
+    "hasImage": false,
+    "pubDate": "2026-12-17T19:33:40.666510Z"
+  },
+  {
+    "id": "gh-733170904",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Sicily to offer €500 a month to stop young people leaving",
+    "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+    "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Sicily to offer €500 a month to stop young people leaving.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T19:33:40.565899Z"
+  },
+  {
     "id": "gh-937389142",
     "source": "The Japan Times",
     "region": "Global",
