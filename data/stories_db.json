@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-609891232",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Google to pay $1 billion and let U.S. schools limit AI in searches",
+    "summary": "The Federal Trade Commission said Google had failed to provide adequate notice to parents and schools before rolling out its AI tools last year.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/17/tech/google-1-billion-schools-ai-search/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Google to pay $1 billion and let U.S. schools limit AI in.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T06:55:27.755961Z"
+  },
+  {
+    "id": "gh-382224618",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Hundreds freed in second part of major Russia-Ukraine POW swap",
+    "summary": "Both sides swapped 502 prisoners each on Wednesday, having exchanged 500 each the day before.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/russia-ukraine-pow-swap-2/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Hundreds freed in second part of major Russia-Ukraine POW swap.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T06:55:27.753737Z"
+  },
+  {
+    "id": "gh-570044144",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Victims mourned five years after Osaka clinic arson attack",
+    "summary": "People laid flowers and prayed in the rain in front of the multitenant building in the city's Kita Ward where the clinic was located.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/osaka-clinic-arson-five-year-anniversary/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/osaka-clinic-arson-five-year-anniversary/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Victims mourned five years after Osaka clinic arson attack.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T06:55:27.751268Z"
+  },
+  {
+    "id": "gh-92796267",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Japan’s tradition of company end-of-year parties is fading away, and a lot of people don’t mind",
+    "summary": "Having a bonenkai? Forget about it! Japan has a number of unique December traditions, such as eating fried chicken on Christmas Eve or going to a local temple late at night on December 31 so you can ring in the new year the moment it starts",
+    "url": "https://soranews24.com/2026/12/17/japans-tradition-of-company-end-of-year-parties-is-fading-away-and-a-lot-of-people-dont-mind/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/17/japans-tradition-of-company-end-of-year-parties-is-fading-away-and-a-lot-of-people-dont-mind/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan’s tradition of company end-of-year parties is fading away, and a lot.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T06:55:26.073580Z"
+  },
+  {
+    "id": "gh-792742635",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese man keeps handing out cash to elderly recyclers after US$1.5m lottery win",
+    "summary": "A Chinese lottery winner who took home nearly 10 million yuan (US$1.5 million) five years ago has been handing out cash to rubbish collectors on the street as his own way of doing charity work.\nThe 28-year-old man from central China’s Jiang",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378213/chinese-man-keeps-handing-out-cash-elderly-recyclers-after-us15m-lottery-win",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378213/chinese-man-keeps-handing-out-cash-elderly-recyclers-after-us15m-lottery-win"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese man keeps handing out cash to elderly recyclers after US$1.5m lottery.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T06:55:25.873303Z"
+  },
+  {
+    "id": "gh-951760488",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "US Supreme Court will review state ban on high-capacity gun magazines",
+    "summary": "The court is also considering a separate challenge to the constitutionality of state and local bans on assault-style rifles, which are owned by millions of Americans.",
+    "url": "https://www.bbc.co.uk/news/articles/cvze77gjn204o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cvze77gjn204o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "US Supreme Court will review state ban on high-capacity gun magazines.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T06:55:25.133560Z"
+  },
+  {
     "id": "gh-27212464",
     "source": "Japan Today",
     "region": "Global",
