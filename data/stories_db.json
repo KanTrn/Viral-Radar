@@ -1,5 +1,59 @@
 [
   {
+    "id": "gh-918710441",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "India mine blast kills 36; prospects dim for about two dozen trapped miners",
+    "summary": "Indian rescue teams were struggling Thursday to reach about two dozen miners trapped underground after a weekend blast that killed 36 people, working through poisonous gases, rocks and…",
+    "url": "https://japantoday.com/category/world/india-mine-blast-kills-36-prospects-dim-for-about-two-dozen-trapped-miners",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/world/india-mine-blast-kills-36-prospects-dim-for-about-two-dozen-trapped-miners"
+      }
+    ],
+    "score": 3,
+    "customHook": "India mine blast kills 36; prospects dim for about two dozen trapped.",
+    "hasImage": false,
+    "pubDate": "2026-12-17T23:24:22.434620Z"
+  },
+  {
+    "id": "gh-917389765",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+    "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Lutnick faces calls to quit as he rejects blame for Nvidia chip.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T23:24:21.047843Z"
+  },
+  {
+    "id": "gh-213394463",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack",
+    "summary": "The girl is one of three teenagers charged in connection with the fatal beating of Chinese chef Jacky Liang aboard a New York City subway train.",
+    "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/ck4gnnew6yd1o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Judge orders release of girl, 15, arrested after fatal New York subway.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T23:24:21.046307Z"
+  },
+  {
     "id": "gh-674051876",
     "source": "UPI Odd News",
     "region": "Global",
