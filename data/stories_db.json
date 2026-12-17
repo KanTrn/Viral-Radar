@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-27212464",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in English League Cup",
+    "summary": "A stunning solo goal by teenager Trey Nyoni capped an exhilarating display by Liverpool’s youngsters in a 4-2 win over Bournemouth that secured a place in the semifinals…",
+    "url": "https://japantoday.com/category/sports/liverpool-youngsters-thrill-as-nyoni-solo-goal-caps-win-over-bournemouth-in-english-league-cup",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/sports/liverpool-youngsters-thrill-as-nyoni-solo-goal-caps-win-over-bournemouth-in-english-league-cup"
+      }
+    ],
+    "score": 3,
+    "customHook": "Liverpool youngsters thrill as Nyoni solo goal caps win over Bournemouth in.",
+    "hasImage": false,
+    "pubDate": "2026-12-17T00:45:57.147487Z"
+  },
+  {
+    "id": "gh-369835237",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
+    "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
+    "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "'They give us joy' - Millions of migrating monarch butterflies arrive in.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T00:45:55.494762Z"
+  },
+  {
+    "id": "gh-477759513",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+    "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+    "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "US Supreme Court to review E Jean Carroll judgement against Trump.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T00:45:55.493237Z"
+  },
+  {
+    "id": "gh-750151975",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+    "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+    "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Google to pay record $1bn over 'pushing' AI tools on children and.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T00:45:55.491807Z"
+  },
+  {
+    "id": "gh-415499836",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+    "summary": " Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing  Tony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over ci",
+    "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives"
+      }
+    ],
+    "score": 3,
+    "customHook": "Blair wished to do business with Putin despite Chechen casualties, archives reveal.",
+    "hasImage": false,
+    "pubDate": "2026-12-17T00:45:55.110444Z"
+  },
+  {
+    "id": "gh-20537257",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Latvian security guard jailed for spying for Russia",
+    "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+    "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Latvian security guard jailed for spying for Russia.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T00:45:55.031762Z"
+  },
+  {
     "id": "gh-700018175",
     "source": "The Japan Times",
     "region": "Global",
