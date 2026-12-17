@@ -1,5 +1,239 @@
 [
   {
+    "id": "gh-937389142",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Peacemakers turned preppers, Nordics unite air power to deter Russia",
+    "summary": "With around 250 combat aircraft, Nordic Air Power would rank among the world's 10 largest, outstripping those of France, Germany and Britain.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/peacemakers-turned-preppers-nordics-russia/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/17/world/politics/peacemakers-turned-preppers-nordics-russia/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Peacemakers turned preppers, Nordics unite air power to deter Russia.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:34.850199Z"
+  },
+  {
+    "id": "gh-98222391",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "EU interpreter unfazed by rise of AI machine translation",
+    "summary": "Charged with live translating speeches and debates among the bloc's 27 nations, Francois says the human dimension cannot be replicated by AI.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/world/society/eu-interpreter-ai-rise/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/17/world/society/eu-interpreter-ai-rise/"
+      }
+    ],
+    "score": 3,
+    "customHook": "EU interpreter unfazed by rise of AI machine translation.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:34.848036Z"
+  },
+  {
+    "id": "gh-686650544",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Congo armed violence makes Ebola fight ‘nearly impossible’",
+    "summary": "The World Health Organization has recorded more than 80 attacks and incidents against health facilities in Ebola-hit regions in six months.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/world/congo-violence-ebola/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/17/world/congo-violence-ebola/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Congo armed violence makes Ebola fight ‘nearly impossible’.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:34.846133Z"
+  },
+  {
+    "id": "gh-50137111",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "JAL pilots had difficulty spotting JCG plane: ‘24 crash draft report",
+    "summary": "A simulation conducted in Aichi Prefecture showed that the pilots would have had trouble finding the JCG aircraft while operating the JAL plane.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/2024-haneda-crash-report/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/2024-haneda-crash-report/"
+      }
+    ],
+    "score": 3,
+    "customHook": "JAL pilots had difficulty spotting JCG plane: ‘24 crash draft report.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:34.843884Z"
+  },
+  {
+    "id": "gh-724986484",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "South Korea plans to phase out all 60 coal-powered stations by 2040",
+    "summary": "Up to nine of the plants may be kept in reserve, however, to safeguard the country's electricity grid, it said.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/south-korea-coal-phase-out/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/south-korea-coal-phase-out/"
+      }
+    ],
+    "score": 3,
+    "customHook": "South Korea plans to phase out all 60 coal-powered stations by 2040.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:34.841490Z"
+  },
+  {
+    "id": "gh-754321422",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Italy bans social media for under-13s",
+    "summary": "Children age 13 to 14 will be allowed to use social media only through accounts linked to those of their parents.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/17/world/society/italy-social-ban-u13/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Italy bans social media for under-13s.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:34.839121Z"
+  },
+  {
+    "id": "gh-48454060",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Three crew members confirmed dead in plane crash off Ehime",
+    "summary": "The plane took off from Oita Airport on Dec. 11, carrying two instructors and one trainee in their 20s to 60s from the company.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/honda-aviation-crash/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/17/japan/honda-aviation-crash/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Three crew members confirmed dead in plane crash off Ehime.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:34.837242Z"
+  },
+  {
+    "id": "gh-9206014",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese student who stabbed bullies in self-defence becomes advocate after acquittal",
+    "summary": "A Chinese student who was detained for nearly a year after stabbing several of his bullies has become an anti-bullying advocate following his acquittal.\nIn 2019, Jiang, then a 14-year-old student in Hunan province in central China, sparked ",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378463/chinese-student-who-stabbed-bullies-self-defence-becomes-advocate-after-acquittal",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378463/chinese-student-who-stabbed-bullies-self-defence-becomes-advocate-after-acquittal"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese student who stabbed bullies in self-defence becomes advocate after acquittal.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:33.008755Z"
+  },
+  {
+    "id": "gh-663513905",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Two catchy songs, one familiar tune and a $10m dispute",
+    "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.",
+    "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Two catchy songs, one familiar tune and a $10m dispute.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:32.417608Z"
+  },
+  {
+    "id": "gh-561998785",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+    "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Blair was keen to build relationship with Putin, new files containing 1999.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:32.145922Z"
+  },
+  {
+    "id": "gh-925188049",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+    "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+    "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:32.142948Z"
+  },
+  {
+    "id": "gh-83602100",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+    "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:32.140912Z"
+  },
+  {
+    "id": "gh-642968250",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "TikTok fined €1.9bn and told to stop 'addictive features'.",
+    "hasImage": true,
+    "pubDate": "2026-12-17T14:00:32.138731Z"
+  },
+  {
     "id": "gh-609891232",
     "source": "The Japan Times",
     "region": "Global",
