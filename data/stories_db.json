@@ -1,5 +1,41 @@
 [
   {
+    "id": "gh-656286480",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Woman wins $100,000 lottery prize while Christmas shopping",
+    "summary": "  An Ohio woman was out doing her Christmas shopping when a feeling in her hand led her to buy a scratch-off lottery ticket worth $100,000.",
+    "url": "https://www.upi.com/Odd_News/2026/12/18/lotto-ohio-lottery-christmas-shopping/7911797613398/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/18/lotto-ohio-lottery-christmas-shopping/7911797613398/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Woman wins $100,000 lottery prize while Christmas shopping.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T20:57:13.947349Z"
+  },
+  {
+    "id": "gh-981790123",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+    "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+    "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "US fans enjoy 'Dunesday' as blockbuster films released on same day.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T20:57:10.968049Z"
+  },
+  {
     "id": "gh-222231715",
     "source": "UPI Odd News",
     "region": "Global",
