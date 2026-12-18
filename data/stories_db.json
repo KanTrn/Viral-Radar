@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-222231715",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Gallstone 'Christmas tree' draws attention at Taiwan hospital",
+    "summary": "  An unusual \"Christmas tree\" at a Taiwan hospital is going viral due to the materials used to make it: more than 3,000 surgically removed gallstones.",
+    "url": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/18/taiwan-paochien-hospital-gallstone-pyramid-christmas-tree/2961797609032/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Gallstone 'Christmas tree' draws attention at Taiwan hospital.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T16:41:03.542585Z"
+  },
+  {
+    "id": "gh-743003417",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Less than 1 percent of Tokyo ward’s Airbnb-style rentals comply with regulations in study",
+    "summary": "As new, stricter regulations go into effect, study finds that even the old standards weren’t being met. Before we get into the meat of this article, let’s take a moment for a little linguistics appetizer. In Japanese, short-term rental prop",
+    "url": "https://soranews24.com/2026/12/18/less-than-1-percent-of-tokyo-wards-airbnb-style-rentals-comply-with-regulations-in-study/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/18/less-than-1-percent-of-tokyo-wards-airbnb-style-rentals-comply-with-regulations-in-study/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Less than 1 percent of Tokyo ward’s Airbnb-style rentals comply with regulations.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T16:41:01.466839Z"
+  },
+  {
+    "id": "gh-488423109",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "He sought refuge in the US after fighting for Afghan human rights. Then ICE arrested him",
+    "summary": " Shaban Ali Rafat endured a harrowing journey through Iran, Brazil, Central America and Mexico before US agents detained him despite an asylum claim  When Afghanistan fell to the  Taliban in August 2021 , shortly after  Joe Biden withdrew t",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/us-immigration-afghanistan-shaban-ali-rafat",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/us-immigration-afghanistan-shaban-ali-rafat"
+      }
+    ],
+    "score": 3,
+    "customHook": "He sought refuge in the US after fighting for Afghan human rights..",
+    "hasImage": false,
+    "pubDate": "2026-12-18T16:41:00.772037Z"
+  },
+  {
+    "id": "gh-871922494",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "Indiana appeals court overturns 130-year sentence of man in teen murder case",
+    "summary": " Court overturns murder conviction and orders a new trial for Richard Allen who was accused of killing two teen girls  An appeals court in Indiana on Friday overturned the  murder conviction  and ordered a new trial for a man in an infamous",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction"
+      }
+    ],
+    "score": 3,
+    "customHook": "Indiana appeals court overturns 130-year sentence of man in teen murder case.",
+    "hasImage": false,
+    "pubDate": "2026-12-18T16:41:00.768752Z"
+  },
+  {
+    "id": "gh-585662984",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "US man who faced nine execution dates told by judge he can walk free from court",
+    "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "US man who faced nine execution dates told by judge he can.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T16:41:00.663201Z"
+  },
+  {
+    "id": "gh-639169361",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+    "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+    "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "At least 15 migrants dead as dinghy hits rocks off Italian island.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T16:41:00.340608Z"
+  },
+  {
     "id": "gh-405209534",
     "source": "The Japan Times",
     "region": "Global",
