@@ -1,5 +1,59 @@
 [
   {
+    "id": "gh-405209534",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan’s senryu contests find poetry in life’s little indignities",
+    "summary": "Haiku conjures up images of cherry blossoms and gardens. But thousands of Japanese people turn to the senryu form to express their feelings instead.",
+    "url": "https://www.japantimes.co.jp/culture/2026/12/18/books/japanese-poetry-competitions-senryu/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/culture/2026/12/18/books/japanese-poetry-competitions-senryu/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan’s senryu contests find poetry in life’s little indignities.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T10:57:54.943704Z"
+  },
+  {
+    "id": "gh-392200849",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan aims to give evacuees access to bathing facilities within 48 hours of disaster",
+    "summary": "The National Disaster Management Agency hopes to reduce disaster-related deaths by improving living conditions at evacuation shelters.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/disaster-bathing-access/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/disaster-bathing-access/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan aims to give evacuees access to bathing facilities within 48 hours.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T10:57:54.941300Z"
+  },
+  {
+    "id": "gh-393847950",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "How Russia is trying to destroy Ukraine from within – video",
+    "summary": " 2026 is the year Russia got stuck. With its offensive stalled on the frontlines, Russia has instead escalated its bombing campaign across the whole of Ukraine. The Guardian’s senior international correspondent Luke Harding examines Putin’s",
+    "url": "https://www.theguardian.com/world/video/2026/dec/18/how-russia-is-trying-to-destroy-ukraine-from-within-video",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/video/2026/dec/18/how-russia-is-trying-to-destroy-ukraine-from-within-video"
+      }
+    ],
+    "score": 3,
+    "customHook": "How Russia is trying to destroy Ukraine from within – video.",
+    "hasImage": false,
+    "pubDate": "2026-12-18T10:57:51.852422Z"
+  },
+  {
     "id": "gh-728778665",
     "source": "The Japan Times",
     "region": "Global",
