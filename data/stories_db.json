@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-728778665",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "The all-about-Trump G20 and U.S.-China ‘detente’",
+    "summary": "The contrasting levels of transparency at the G20 and U.S.-China summits raise questions about Washington's diplomatic strategy.",
+    "url": "https://www.japantimes.co.jp/commentary/2026/12/18/world/g20-us-china-detente/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/commentary/2026/12/18/world/g20-us-china-detente/"
+      }
+    ],
+    "score": 3,
+    "customHook": "The all-about-Trump G20 and U.S.-China ‘detente’.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T04:20:46.442999Z"
+  },
+  {
+    "id": "gh-751564848",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "SMBC Nikko set to regain top yen bond ranking after six years",
+    "summary": "SMBC Nikko made particularly strong gains in Samurai bonds, yen-denominated debt issued in Japan by overseas borrowers.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/smbc-nikko-yen-bond-ranking/"
+      }
+    ],
+    "score": 3,
+    "customHook": "SMBC Nikko set to regain top yen bond ranking after six years.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T04:20:46.440460Z"
+  },
+  {
+    "id": "gh-830765311",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Use of controversial YouTuber for government PR inappropriate, say 48% in survey",
+    "summary": "Japan's top government spokesman said the YouTuber's appointment aimed to help people in their 20s and 30s deepen their understanding.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/society/conspiracy-youtuber-inappropriate-survey/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/18/japan/society/conspiracy-youtuber-inappropriate-survey/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Use of controversial YouTuber for government PR inappropriate, say 48% in survey.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T04:20:46.438362Z"
+  },
+  {
+    "id": "gh-358438683",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Stray dogs a growing menace in Egypt as human and canine populations rise",
+    "summary": "Egypt now has around 110 million people and, according to the Agriculture Ministry, 12 million to 14 million stray dogs.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/18/world/society/egypt-stray-dogs/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/18/world/society/egypt-stray-dogs/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Stray dogs a growing menace in Egypt as human and canine populations.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T04:20:46.435712Z"
+  },
+  {
+    "id": "gh-176557351",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S.",
+    "summary": "While U.S. policymakers close one loophole, other undiscovered ones continue to be exploited.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/china-companies-us-data-centers/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/18/companies/china-companies-us-data-centers/"
+      }
+    ],
+    "score": 4,
+    "customHook": "Chinese companies hunt for access to AI chips in cat-and-mouse game with.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T04:20:46.433547Z"
+  },
+  {
+    "id": "gh-216261003",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Japanese woman arrested for pouring curry powder on stranger’s bag inside train",
+    "summary": "Confusion and stains remain following strange and spicy incident. I think most of us would agree that the ideal morning commute is an uneventful one. If you’re on your way to work or school, there’s really not time to enjoy anything excitin",
+    "url": "https://soranews24.com/2026/12/18/japanese-woman-arrested-for-pouring-curry-powder-on-strangers-bag-inside-train/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/18/japanese-woman-arrested-for-pouring-curry-powder-on-strangers-bag-inside-train/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japanese woman arrested for pouring curry powder on stranger’s bag inside train.",
+    "hasImage": true,
+    "pubDate": "2026-12-18T04:20:44.747394Z"
+  },
+  {
     "id": "gh-918710441",
     "source": "Japan Today",
     "region": "Global",
