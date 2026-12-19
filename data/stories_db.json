@@ -1,5 +1,41 @@
 [
   {
+    "id": "gh-628788163",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Strong Hokkaido quake prompts rare advisory for subsequent temblor",
+    "summary": "An advisory for a potential subsequent huge earthquake striking off Hokkaido or the Sanriku coastal area was issued.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Strong Hokkaido quake prompts rare advisory for subsequent temblor.",
+    "hasImage": true,
+    "pubDate": "2026-12-19T00:13:42.274874Z"
+  },
+  {
+    "id": "gh-523713051",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 4,
+    "customHook": "Luigi Mangione sentenced to more than 35 years in prison for killing.",
+    "hasImage": true,
+    "pubDate": "2026-12-19T00:13:39.553343Z"
+  },
+  {
     "id": "gh-656286480",
     "source": "UPI Odd News",
     "region": "Global",
