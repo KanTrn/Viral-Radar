@@ -1,5 +1,23 @@
 [
   {
+    "id": "gh-501947402",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "‘Psychological torture’: the vulnerable, legal immigrants pulled into Trump’s chaotic third-country deportations",
+    "summary": " Despite protections, LGBTQ+ people have been transported to Mexico, and onward to countries they fled for very real threats of persecution, with no apparent legal framework  It started out as an ordinary fall evening for Laura Castro, eati",
+    "url": "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations"
+      }
+    ],
+    "score": 3,
+    "customHook": "‘Psychological torture’: the vulnerable, legal immigrants pulled into Trump’s chaotic third-country deportations.",
+    "hasImage": false,
+    "pubDate": "2026-12-19T16:38:43.226857Z"
+  },
+  {
     "id": "gh-783921447",
     "source": "The Japan Times",
     "region": "Global",
