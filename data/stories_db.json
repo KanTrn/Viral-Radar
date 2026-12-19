@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-27068265",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed",
+    "summary": "Japan's currency slipped to ¥161.67 per dollar in early New York trading, after earlier gaining as much as 0.5%.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed.",
+    "hasImage": true,
+    "pubDate": "2026-12-19T05:56:54.793872Z"
+  },
+  {
+    "id": "gh-312035910",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan considering four income threshold options for elderly medical costs",
+    "summary": "By lowering the threshold, the ministry plans to increase the number of people paying 30% of medical costs on their own.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan considering four income threshold options for elderly medical costs.",
+    "hasImage": true,
+    "pubDate": "2026-12-19T05:56:54.791417Z"
+  },
+  {
+    "id": "gh-534733115",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+    "summary": "Trump issued his ultimatum during a meeting with South Korean President Lee Jae Myung at his Mar-a-Lago club in Palm Beach, Florida, on Friday.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Trump threatens to pull U.S. troops from South Korea over trade deficit.",
+    "hasImage": true,
+    "pubDate": "2026-12-19T05:56:54.788637Z"
+  },
+  {
+    "id": "gh-597151967",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese boy spends hours writing poem in calligraphy on home window partly on knees",
+    "summary": "An 11-year-old boy in central China spent hours – partly on his knees – writing a famous poem in calligraphy on a window at home, earning widespread praise online.\nWang Youze, a Primary Six student in Wuhan, in Hubei province, practised wri",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378689/chinese-boy-spends-hours-writing-poem-calligraphy-home-window-partly-knees",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378689/chinese-boy-spends-hours-writing-poem-calligraphy-home-window-partly-knees"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese boy spends hours writing poem in calligraphy on home window partly.",
+    "hasImage": true,
+    "pubDate": "2026-12-19T05:56:52.976974Z"
+  },
+  {
     "id": "gh-628788163",
     "source": "The Japan Times",
     "region": "Global",
