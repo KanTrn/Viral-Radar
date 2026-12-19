@@ -1,5 +1,41 @@
 [
   {
+    "id": "gh-783921447",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Whitecaps capture first MLS Cup title amid uncertainty about team’s future",
+    "summary": "The Whitecaps are just the second Canadian side to lift the trophy after Toronto FC won in 2017.",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/19/soccer/whitecaps-win-mls-cup/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Whitecaps capture first MLS Cup title amid uncertainty about team’s future.",
+    "hasImage": true,
+    "pubDate": "2026-12-19T11:45:34.401971Z"
+  },
+  {
+    "id": "gh-717580307",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Researchers uncover detailed process ancient Chinese used to brew alcohol 5,000 years ago",
+    "summary": "Making alcohol is as much an art as a science, demanding experimentation, repeated adjustments and plenty of trial and error.\nSo it is little surprise that people making alcohol 5,000 years ago also used elaborate techniques to create a fla",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378711/researchers-uncover-detailed-process-ancient-chinese-used-brew-alcohol-5000-years-ago",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378711/researchers-uncover-detailed-process-ancient-chinese-used-brew-alcohol-5000-years-ago"
+      }
+    ],
+    "score": 3,
+    "customHook": "Researchers uncover detailed process ancient Chinese used to brew alcohol 5,000 years.",
+    "hasImage": true,
+    "pubDate": "2026-12-19T11:45:32.727771Z"
+  },
+  {
     "id": "gh-27068265",
     "source": "The Japan Times",
     "region": "Global",
