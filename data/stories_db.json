@@ -1,5 +1,41 @@
 [
   {
+    "id": "gh-862911218",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan’s drone wingmen can’t wait until 2035",
+    "summary": "Events in Iran showed that new technologies assumed to be years away from relevance, in particular AI-enabled drones, are already shaping combat.",
+    "url": "https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/commentary/2026/12/20/world/japans-drones-cant-wait/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan’s drone wingmen can’t wait until 2035.",
+    "hasImage": true,
+    "pubDate": "2026-12-20T15:57:55.793071Z"
+  },
+  {
+    "id": "gh-510154680",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Japanese train platform becomes a hot sake station for a limited time this winter",
+    "summary": "Enjoy Japanese food and hot sake at a Tokyo site that&#8217;s usually off-limits to the public. Train stations in Japan have a unique vibe about them, but this winter one station in Tokyo will be vibing harder than the rest of them, thanks ",
+    "url": "https://soranews24.com/2026/12/20/japanese-train-platform-becomes-a-hot-sake-station-for-a-limited-time-this-winter/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/20/japanese-train-platform-becomes-a-hot-sake-station-for-a-limited-time-this-winter/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japanese train platform becomes a hot sake station for a limited time.",
+    "hasImage": true,
+    "pubDate": "2026-12-20T15:57:53.757930Z"
+  },
+  {
     "id": "gh-963482662",
     "source": "The Japan Times",
     "region": "Global",
