@@ -1,5 +1,59 @@
 [
   {
+    "id": "gh-981110420",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Three-time Grand Slam champion Stan Wawrinka says final farewell to tennis",
+    "summary": "Wawrinka is hanging up his racket at 41, bringing down the curtain on a 24-year career that saw him break through and beat the very best in a golden era of the sport.",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/20/tennis/wawrinka-final-farewell-tennis-backhand/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Three-time Grand Slam champion Stan Wawrinka says final farewell to tennis.",
+    "hasImage": true,
+    "pubDate": "2026-12-20T03:58:03.391967Z"
+  },
+  {
+    "id": "gh-747348096",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Christmas cheer in Indonesia masks fears for religious freedom",
+    "summary": "Followers of many minority and Indigenous religions complain of being sidelined, even targeted, and at least 15 people are behind bars for blasphemy convictions.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/society/christmas-cheer-indonesia/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/20/asia-pacific/society/christmas-cheer-indonesia/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Christmas cheer in Indonesia masks fears for religious freedom.",
+    "hasImage": true,
+    "pubDate": "2026-12-20T03:58:03.390025Z"
+  },
+  {
+    "id": "gh-845779815",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move – now wins races",
+    "summary": "A 15-year-old girl from China recently won gold at her provincial games for persons with disabilities. But eight years ago, she could not even stand – and might never have learned to walk without the help of a group of kind-hearted people i",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378735/shanghai-papa-funds-surgery-chinese-girl-who-crawled-move-now-wins-races"
+      }
+    ],
+    "score": 3,
+    "customHook": "‘Shanghai Papa’ funds surgery for Chinese girl who crawled to move –.",
+    "hasImage": true,
+    "pubDate": "2026-12-20T03:58:01.942904Z"
+  },
+  {
     "id": "gh-501947402",
     "source": "Guardian US",
     "region": "Global",
