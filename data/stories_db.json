@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-963482662",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Hong Kong’s IPO boom loses steam with 600 deals in waiting",
+    "summary": "The reversal leaves Hong Kong facing a tougher fundraising landscape in 2027.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/20/markets/hong-kong-ipo-boom-fade/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/20/markets/hong-kong-ipo-boom-fade/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Hong Kong’s IPO boom loses steam with 600 deals in waiting.",
+    "hasImage": true,
+    "pubDate": "2026-12-20T10:00:23.393365Z"
+  },
+  {
+    "id": "gh-550491504",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "U.S. Marine arrested in Hiroshima over alleged robbery resulting in injury",
+    "summary": "The suspect allegedly stole a laptop from an adult entertainment shop in the city of Hiroshima and injured a male employee of the store.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/crime-legal/us-marine-arrest-robbery/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/20/japan/crime-legal/us-marine-arrest-robbery/"
+      }
+    ],
+    "score": 3,
+    "customHook": "U.S. Marine arrested in Hiroshima over alleged robbery resulting in injury.",
+    "hasImage": true,
+    "pubDate": "2026-12-20T10:00:23.391418Z"
+  },
+  {
+    "id": "gh-148758268",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Can two grown men spend 10,000 yen at Japan’s famous “reverse photo fraud” cafe chain?",
+    "summary": "Two reporters push their stomachs to the absolute limit. For most Japanese coffee chains, portion sizes tend to skew towards the modest side of the scales, but Komeda’s Coffee is a completely different beast. Originally hailing from Nagoya,",
+    "url": "https://soranews24.com/2026/12/20/can-two-grown-men-spend-10000-yen-at-japans-famous-reverse-photo-fraud-cafe-chain/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/20/can-two-grown-men-spend-10000-yen-at-japans-famous-reverse-photo-fraud-cafe-chain/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Can two grown men spend 10,000 yen at Japan’s famous “reverse photo.",
+    "hasImage": true,
+    "pubDate": "2026-12-20T10:00:21.929573Z"
+  },
+  {
+    "id": "gh-167055205",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Spanish activists urge outgoing government to clear backlog of migration applications",
+    "summary": " Fears grow over what a rightwing government could mean for 1.2 million people who have applied to regularise status  Migrant rights campaigners in Spain have called for urgent action from Pedro Sánchez’s outgoing government, as anxieties s",
+    "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/2026/dec/20/spanish-activists-urge-outgoing-government-to-clear-backlog-of-migration-applications"
+      }
+    ],
+    "score": 3,
+    "customHook": "Spanish activists urge outgoing government to clear backlog of migration applications.",
+    "hasImage": false,
+    "pubDate": "2026-12-20T10:00:20.815230Z"
+  },
+  {
     "id": "gh-981110420",
     "source": "The Japan Times",
     "region": "Global",
