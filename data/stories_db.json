@@ -1,5 +1,95 @@
 [
   {
+    "id": "gh-228989954",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Five takeaways from Japan’s new defense documents",
+    "summary": "The three documents were revised just four years after the previous versions were adopted — the shortest interval between revisions to date.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/politics/defense-documents-five-takeaways/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/politics/defense-documents-five-takeaways/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Five takeaways from Japan’s new defense documents.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T04:27:42.699612Z"
+  },
+  {
+    "id": "gh-444708072",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Bruno Fernandes confident struggling Manchester United will avoid relegation",
+    "summary": "Ten of the last 11 teams to be bottom of the Premier League on Christmas Day have been relegated.",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/21/soccer/bruno-fernandes-manchester-united-confidence/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/21/soccer/bruno-fernandes-manchester-united-confidence/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Bruno Fernandes confident struggling Manchester United will avoid relegation.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T04:27:42.697966Z"
+  },
+  {
+    "id": "gh-75544472",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "EU floats access to Japan, South Korea for car parts if aligned on China",
+    "summary": "Chinese brands have been gaining market share in the EU at rapid pace in recent years.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/21/economy/eu-japan-car-parts-access/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/21/economy/eu-japan-car-parts-access/"
+      }
+    ],
+    "score": 3,
+    "customHook": "EU floats access to Japan, South Korea for car parts if aligned.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T04:27:42.696611Z"
+  },
+  {
+    "id": "gh-390536350",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Tokyo condo price cuts hit record, surpassing Lehman-era levels",
+    "summary": "The average reduction in listing prices across Tokyo's six central wards widened to 8.5% in November, real estate research firm Tokyo Kantei has said.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/21/tokyo-condo-price-cuts-record-margin/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Tokyo condo price cuts hit record, surpassing Lehman-era levels.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T04:27:42.695148Z"
+  },
+  {
+    "id": "gh-893564280",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "China teachers removed from posts after filming, scolding student for taking extra rice",
+    "summary": "Three teachers at a secondary school in central China have been reassigned to another school after harshly criticising a student in public for taking two bowls of rice, leaving him in tears and trembling.\nOn December 3, a male student in Gr",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378775/china-teachers-removed-posts-after-filming-scolding-student-taking-extra-rice",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378775/china-teachers-removed-posts-after-filming-scolding-student-taking-extra-rice"
+      }
+    ],
+    "score": 3,
+    "customHook": "China teachers removed from posts after filming, scolding student for taking extra.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T04:27:40.165853Z"
+  },
+  {
     "id": "gh-549900372",
     "source": "Japan Today",
     "region": "Global",
