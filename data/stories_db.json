@@ -1,5 +1,149 @@
 [
   {
+    "id": "gh-716818149",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Cases of teacher sexual misconduct involving students rise over 25% in Japan",
+    "summary": "The education ministry said it would push for schools to eliminate situations in which teachers are alone with students in enclosed environments.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/educators-misconduct-survey/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/educators-misconduct-survey/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Cases of teacher sexual misconduct involving students rise over 25% in Japan.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T12:41:42.513843Z"
+  },
+  {
+    "id": "gh-867612400",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan chip-gear stocks fall on worries over U.S. export curbs",
+    "summary": "Shares of Tokyo Electron and Kokusai Electric, chip equipment makers with high exposure to China, fell as much as 2.1% and 6.6%, respectively.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan chip-gear stocks fall on worries over U.S. export curbs.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T12:41:42.510784Z"
+  },
+  {
+    "id": "gh-548344588",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese student’s paid elderly companionship service sparks debate over safety, authenticity",
+    "summary": "A 22-year-old Chinese postgraduate student has launched a start-up offering companionship services to seniors who live apart from their children, sparking debate about loneliness among older people and the authenticity of paid care.\nJiang Y",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378868/chinese-students-paid-elderly-companionship-service-sparks-debate-over-safety-authenticity",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378868/chinese-students-paid-elderly-companionship-service-sparks-debate-over-safety-authenticity"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese student’s paid elderly companionship service sparks debate over safety, authenticity.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T12:41:40.165694Z"
+  },
+  {
+    "id": "gh-473860288",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "'Dunesday' helps smash US box office record with $465m weekend",
+    "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+    "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 4,
+    "customHook": "'Dunesday' helps smash US box office record with $465m weekend.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T12:41:39.532037Z"
+  },
+  {
+    "id": "gh-572383629",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "US braces for storm that could bring Christmas travel disruption",
+    "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "US braces for storm that could bring Christmas travel disruption.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T12:41:39.529504Z"
+  },
+  {
+    "id": "gh-31126217",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Many at Stanford want to know why a  student charged with rape returned to class",
+    "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+    "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Many at Stanford want to know why a student charged with rape.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T12:41:39.526937Z"
+  },
+  {
+    "id": "gh-991175777",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+    "summary": " Despite a Russian airstrike damaging the National Opera of Ukraine, rehearsals are under way for a new ballet, Shchedryk: One Song, Millions of Lives  Somehow, despite nearly five years of horrific attacks on Kyiv, no one imagined the Russ",
+    "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength"
+      }
+    ],
+    "score": 3,
+    "customHook": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas.",
+    "hasImage": false,
+    "pubDate": "2026-12-21T12:41:39.263604Z"
+  },
+  {
+    "id": "gh-782490683",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Sicily approves €500-a-month grants for young people who stay on the island",
+    "summary": " Sicilians aged 18 to 25 can claim up to €6,000 a year to help cover rent or education under scheme aimed at stemming ongoing exodus  Sicily has approved grants of up to €500 a month for eligible 18- to 25-year-olds who choose to stay on th",
+    "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/society/2026/dec/21/sicily-grants-for-young-people-stay"
+      }
+    ],
+    "score": 3,
+    "customHook": "Sicily approves €500-a-month grants for young people who stay on the island.",
+    "hasImage": false,
+    "pubDate": "2026-12-21T12:41:39.260463Z"
+  },
+  {
     "id": "gh-228989954",
     "source": "The Japan Times",
     "region": "Global",
