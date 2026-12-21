@@ -1,5 +1,41 @@
 [
   {
+    "id": "gh-59483965",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Watch: Man throws table tennis ball into a cup from 53 feet away",
+    "summary": "  A serial record-breaker from Idaho said it took him 354 tries to throw a table tennis ball into a cup from a distance of nearly 53 feet away.",
+    "url": "https://www.upi.com/Odd_News/2026/12/21/guinness-world-records-david-rush-ping-pong-ball-cup-distance/1291797863254/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/21/guinness-world-records-david-rush-ping-pong-ball-cup-distance/1291797863254/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Watch: Man throws table tennis ball into a cup from 53 feet.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T21:29:24.952564Z"
+  },
+  {
+    "id": "gh-139930997",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Neighborhood's Christmas tradition started with an abandoned toilet",
+    "summary": "  A Missouri neighborhood's unusual \"Magic Potty\" tradition has returned for a 10th year after starting with a forgotten portable toilet.",
+    "url": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/21/lees-summit-missouri-magic-potty/6381797873163/"
+      }
+    ],
+    "score": 4,
+    "customHook": "Neighborhood's Christmas tradition started with an abandoned toilet.",
+    "hasImage": true,
+    "pubDate": "2026-12-21T21:29:24.949881Z"
+  },
+  {
     "id": "gh-716818149",
     "source": "The Japan Times",
     "region": "Global",
