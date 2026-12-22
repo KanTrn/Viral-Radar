@@ -1,5 +1,95 @@
 [
   {
+    "id": "gh-959939907",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "DeVito snatches crucial late win for Patriots at Chiefs",
+    "summary": "Quarterback Tommy DeVito, standing in for the injured Drake Maye, passed for 255 yards and two touchdowns, including his decisive nine-yard throw.",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/22/more-sports/patriots-chiefs-devito/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/22/more-sports/patriots-chiefs-devito/"
+      }
+    ],
+    "score": 3,
+    "customHook": "DeVito snatches crucial late win for Patriots at Chiefs.",
+    "hasImage": true,
+    "pubDate": "2026-12-22T11:04:42.279143Z"
+  },
+  {
+    "id": "gh-905735536",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan’s New Year’s gift budget up for first time in three years",
+    "summary": "According to the survey, the average budget of 2,136 respondents age 18 or older who plan to give otoshidama rose 11% from a year earlier to ¥26,671.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/japan-new-year-money-gift-budget/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/japan-new-year-money-gift-budget/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan’s New Year’s gift budget up for first time in three years.",
+    "hasImage": true,
+    "pubDate": "2026-12-22T11:04:42.276597Z"
+  },
+  {
+    "id": "gh-173516741",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Palau leader praises Takaichi on Taiwan as Tokyo offers Pacific island nation military aid",
+    "summary": "Japan said it will provide ¥660 million in security assistance to Palau, an announcement that came during President Surangel Whipps Jr.'s visit.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/politics/palau-president-interview/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/politics/palau-president-interview/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Palau leader praises Takaichi on Taiwan as Tokyo offers Pacific island nation.",
+    "hasImage": true,
+    "pubDate": "2026-12-22T11:04:42.273662Z"
+  },
+  {
+    "id": "gh-474213639",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "China teacher fired for slapping student during fight over in-class gaming, sparking debate",
+    "summary": "A classroom altercation at a university in eastern China has sparked online controversy after a teacher and student slapped each other, leading to the instructor’s dismissal.\nOn December 2, Jiang Qiuhong, a mental health education instructo",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379010/china-teacher-fired-slapping-student-during-fight-over-class-gaming-sparking-debate",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379010/china-teacher-fired-slapping-student-during-fight-over-class-gaming-sparking-debate"
+      }
+    ],
+    "score": 3,
+    "customHook": "China teacher fired for slapping student during fight over in-class gaming, sparking.",
+    "hasImage": true,
+    "pubDate": "2026-12-22T11:04:40.608591Z"
+  },
+  {
+    "id": "gh-223399872",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+    "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+    "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids.",
+    "hasImage": true,
+    "pubDate": "2026-12-22T11:04:40.058925Z"
+  },
+  {
     "id": "gh-105257435",
     "source": "The Japan Times",
     "region": "Global",
