@@ -1,5 +1,23 @@
 [
   {
+    "id": "gh-422858490",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
+    "summary": "The International Monetary Fund on Tuesday approved about $1.6 billion in fresh funding for Ukraine, forecasting that ‌the country's economy would contract this year and next as Russia's…",
+    "url": "https://japantoday.com/category/world/imf-approves-1.6-billion-for-ukraine-as-russian-attacks-strain-economy",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/world/imf-approves-1.6-billion-for-ukraine-as-russian-attacks-strain-economy"
+      }
+    ],
+    "score": 3,
+    "customHook": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy.",
+    "hasImage": false,
+    "pubDate": "2026-12-22T23:42:25.288413Z"
+  },
+  {
     "id": "gh-157782474",
     "source": "Guardian Europe",
     "region": "Global",
