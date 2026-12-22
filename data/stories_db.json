@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-105257435",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Myanmar sentences 18 Thais to 27 years in prison over scams",
+    "summary": "Myanmar, along with Cambodia and Laos, has become a hub for groups operating fake romance and cryptocurrency investment schemes from scam compounds.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/crime-legal/myanmar-18-thai-prison-scams/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/22/asia-pacific/crime-legal/myanmar-18-thai-prison-scams/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Myanmar sentences 18 Thais to 27 years in prison over scams.",
+    "hasImage": true,
+    "pubDate": "2026-12-22T03:04:45.210930Z"
+  },
+  {
+    "id": "gh-566594639",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Takaichi calls for wage hikes at levels similar to recent years",
+    "summary": "Businesses and unions are gearing up for annual wage negotiations that are expected to culminate with deals in March.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/22/economy/japan-takaichi-wage-hike-call/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/22/economy/japan-takaichi-wage-hike-call/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Takaichi calls for wage hikes at levels similar to recent years.",
+    "hasImage": true,
+    "pubDate": "2026-12-22T03:04:45.208759Z"
+  },
+  {
+    "id": "gh-458031227",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Surveillance tools and intelligence build-out boost U.S. immigration enforcement",
+    "summary": "Authorities are spending hundreds of millions of dollars on an expansive, integrated system while hiring more analysts to assist field agents.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/ice-target-lists-intelligence/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/ice-target-lists-intelligence/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Surveillance tools and intelligence build-out boost U.S. immigration enforcement.",
+    "hasImage": true,
+    "pubDate": "2026-12-22T03:04:45.206871Z"
+  },
+  {
+    "id": "gh-496933830",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Japan’s mac ‘n cheese bread is the country’s newest viral bakery hit [Taste test]",
+    "summary": "American comfort food finds a new home inside buns at a Japanese bakery chain. Even when the food of one country becomes a hit in another, there are still some dishes that are hard to find outside of native kitchens. So, for example, while ",
+    "url": "https://soranews24.com/2026/12/22/japans-mac-n-cheese-bread-is-the-countrys-newest-viral-bakery-hit-taste-test/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/22/japans-mac-n-cheese-bread-is-the-countrys-newest-viral-bakery-hit-taste-test/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan’s mac ‘n cheese bread is the country’s newest viral bakery hit.",
+    "hasImage": true,
+    "pubDate": "2026-12-22T03:04:43.135747Z"
+  },
+  {
+    "id": "gh-48880664",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Japan’s attitude about Christmas is changing, survey shows",
+    "summary": "Although Christmas in Japan has long been romanticized as the ideal date night, most survey respondents don&#8217;t plan to spend it as a couple. With only about 1 percent of Japan&#8217;s population identifying religiously as Christian, pe",
+    "url": "https://soranews24.com/2026/12/22/japans-attitude-about-christmas-is-changing-survey-shows/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/22/japans-attitude-about-christmas-is-changing-survey-shows/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan’s attitude about Christmas is changing, survey shows.",
+    "hasImage": true,
+    "pubDate": "2026-12-22T03:04:43.133270Z"
+  },
+  {
+    "id": "gh-884574253",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – as it happened",
+    "summary": " This live blog is now closed.     House passes export-control bill in emphatic rebuke to Trump      Sign up for the Breaking News US email      OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates"
+      }
+    ],
+    "score": 3,
+    "customHook": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s.",
+    "hasImage": false,
+    "pubDate": "2026-12-22T03:04:42.361638Z"
+  },
+  {
     "id": "gh-59483965",
     "source": "UPI Odd News",
     "region": "Global",
