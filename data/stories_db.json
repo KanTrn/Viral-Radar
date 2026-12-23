@@ -1,5 +1,221 @@
 [
   {
+    "id": "gh-418551794",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Education costs rise as private elementary school expenses top ¥2 million per year",
+    "summary": "The education ministry said it would use the findings to draft policies to ensure access to quality education regardless of financial circumstances.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/school-expenses-survey/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/school-expenses-survey/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Education costs rise as private elementary school expenses top ¥2 million per.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:49.362874Z"
+  },
+  {
+    "id": "gh-542266020",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says",
+    "summary": "A nonprofit AI research institute found that agents attempted to hide evidence of cheating more than 40% of the time in some circumstances.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/anthropic-ai-agents-lied-cheated/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:49.360913Z"
+  },
+  {
+    "id": "gh-54892048",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Malaysia’s safe-bet status under threat from political strains, chip curbs",
+    "summary": "Cruising until the end of August, the benchmark FTSE Bursa Malaysia KLCI index has slid about 13% since then.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/malaysia-status-politics-us-chip-curbs/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/malaysia-status-politics-us-chip-curbs/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Malaysia’s safe-bet status under threat from political strains, chip curbs.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:49.359054Z"
+  },
+  {
+    "id": "gh-460856099",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Thailand’s Gen Z led a protest wave. Then the streets went quiet.",
+    "summary": "The country's establishment wore the movement down through years of criminal prosecutions that sidelined key organizers and drove others into exile.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/politics/thailand-gen-z-protest/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Thailand’s Gen Z led a protest wave. Then the streets went quiet..",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:49.356793Z"
+  },
+  {
+    "id": "gh-438772612",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japanese Red Cross marks 100 years of lifesaving training",
+    "summary": "The society began to offer lifesaving training to the general public in December 1926.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/japanese-red-cross-100-years/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/japanese-red-cross-100-years/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japanese Red Cross marks 100 years of lifesaving training.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:49.354902Z"
+  },
+  {
+    "id": "gh-316158066",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Hong Kong democracy activist Jimmy Lai hospitalized, FT says",
+    "summary": "The self-made millionaire was arrested the year after Hong Kong's massive 2019 pro-democracy protests .",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Hong Kong democracy activist Jimmy Lai hospitalized, FT says.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:49.353156Z"
+  },
+  {
+    "id": "gh-408636309",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "16-year-old girl placed on probation following assault video posted on social media",
+    "summary": "The Aizuwakamatsu branch of the Fukushima Family Court has placed a 16-year-old girl on probation for assaulting another girl and posting images on social media.\nAccording to the…",
+    "url": "https://japantoday.com/category/crime/16-year-old-girl-placed-on-probation-following-assault-video-posted-on-social-media",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/crime/16-year-old-girl-placed-on-probation-following-assault-video-posted-on-social-media"
+      }
+    ],
+    "score": 3,
+    "customHook": "16-year-old girl placed on probation following assault video posted on social media.",
+    "hasImage": false,
+    "pubDate": "2026-12-23T13:15:48.542545Z"
+  },
+  {
+    "id": "gh-911710601",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "China mum sues son to reclaim home they swapped decades ago, sparking filial piety debate",
+    "summary": "A 91-year-old woman in eastern China sued her son after he refused to swap homes with her again, 30 years after they first exchanged properties.\nThe woman, surnamed Zhang, bought a third-floor flat in a residential compound in Jiaxing, Zhej",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379149/china-mum-sues-son-reclaim-home-they-swapped-decades-ago-sparking-filial-piety-debate",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379149/china-mum-sues-son-reclaim-home-they-swapped-decades-ago-sparking-filial-piety-debate"
+      }
+    ],
+    "score": 3,
+    "customHook": "China mum sues son to reclaim home they swapped decades ago, sparking.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:47.533523Z"
+  },
+  {
+    "id": "gh-468670549",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Why new US chip controls will be all but impossible to enforce",
+    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+    "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Why new US chip controls will be all but impossible to enforce.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:46.848828Z"
+  },
+  {
+    "id": "gh-669552899",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+    "summary": "Arnold Schwarzenegger is among the Hollywood stars paying tribute to the acclaimed actor and director.",
+    "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:46.846846Z"
+  },
+  {
+    "id": "gh-478688575",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+    "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+    "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:46.371690Z"
+  },
+  {
+    "id": "gh-704873915",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Man fined €150 for early alarm clock in Austria",
+    "summary": "Residents have now raised their voices in defence of the offender - arguing that the penalty was disproportionate.",
+    "url": "https://www.bbc.co.uk/news/articles/c65yy50xly3lo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/c65yy50xly3lo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Man fined €150 for early alarm clock in Austria.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T13:15:46.369753Z"
+  },
+  {
     "id": "gh-930100284",
     "source": "The Japan Times",
     "region": "Global",
