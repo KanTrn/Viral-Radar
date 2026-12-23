@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-930100284",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Emperor Emeritus Akihito turns 93, with health in stable condition",
+    "summary": "Despite his chronic heart condition, the former emperor remains in relatively good health.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/emperor-emeritus-akihito-turns-93/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/emperor-emeritus-akihito-turns-93/"
+      }
+    ],
+    "score": 4,
+    "customHook": "Emperor Emeritus Akihito turns 93, with health in stable condition.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T05:06:24.305933Z"
+  },
+  {
+    "id": "gh-779105527",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "ICC names Japan and 10 other countries to new group for contacting nonmembers",
+    "summary": "The Japanese government hopes to draw on its alliance with the U.S. to play an active role in efforts to have U.S. sanctions against the court lifted.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/politics/icc-dialogue-group/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/23/japan/politics/icc-dialogue-group/"
+      }
+    ],
+    "score": 3,
+    "customHook": "ICC names Japan and 10 other countries to new group for contacting.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T05:06:24.303565Z"
+  },
+  {
+    "id": "gh-901947066",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Studio Ghibli celebrates New Year in Japan with Spirited Away hanafuda cards",
+    "summary": "Traditional Japanese playing cards feature 48 beautifully illustrated designs inspired by the beloved anime movie. Studio Ghibli likes to shine a spotlight on Japanese traditions through its anime movies, and this fondness also shines brigh",
+    "url": "https://soranews24.com/2026/12/23/studio-ghibli-celebrates-new-year-in-japan-with-spirited-away-hanafuda-cards/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/23/studio-ghibli-celebrates-new-year-in-japan-with-spirited-away-hanafuda-cards/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Studio Ghibli celebrates New Year in Japan with Spirited Away hanafuda cards.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T05:06:22.653713Z"
+  },
+  {
+    "id": "gh-842963948",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Dirty Harry to Million Dollar Baby: the many highs of Clint Eastwood's Hollywood career",
+    "summary": "After starting out as 6'4\" Californian cowboy, Clint Eastwood took on a variety of roles and self-directed movies that won Oscar after Oscar.",
+    "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Dirty Harry to Million Dollar Baby: the many highs of Clint Eastwood's.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T05:06:21.609966Z"
+  },
+  {
     "id": "gh-422858490",
     "source": "Japan Today",
     "region": "Global",
