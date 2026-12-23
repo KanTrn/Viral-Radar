@@ -1,5 +1,59 @@
 [
   {
+    "id": "gh-704900196",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Remarkable mosaic uncovered at site of school where Aristotle taught Alexander the Great – video",
+    "summary": " Greek archaeologists have discovered a vast mosaic in northern Greece, described by officials as one of the finest surviving artworks of the classical era. The 150 sq metre floor was found at Mieza, near modern-day Naousa, and once adorned",
+    "url": "https://www.theguardian.com/world/video/2026/dec/23/remarkable-mosaic-uncovered-at-site-of-school-where-aristotle-taught-alexander-the-great-video",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/video/2026/dec/23/remarkable-mosaic-uncovered-at-site-of-school-where-aristotle-taught-alexander-the-great-video"
+      }
+    ],
+    "score": 3,
+    "customHook": "Remarkable mosaic uncovered at site of school where Aristotle taught Alexander the.",
+    "hasImage": false,
+    "pubDate": "2026-12-23T19:48:08.355775Z"
+  },
+  {
+    "id": "gh-934060897",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
+    "summary": "Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.",
+    "url": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T19:48:08.288587Z"
+  },
+  {
+    "id": "gh-418680254",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+    "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+    "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Finland says unmanned object shot down after crossing eastern border with Russia.",
+    "hasImage": true,
+    "pubDate": "2026-12-23T19:48:08.286367Z"
+  },
+  {
     "id": "gh-418551794",
     "source": "The Japan Times",
     "region": "Global",
