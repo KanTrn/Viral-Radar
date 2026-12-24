@@ -1,5 +1,59 @@
 [
   {
+    "id": "gh-71603427",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "The brief, bright promise of Taisho Japan",
+    "summary": "A century ago, on Christmas Day 1926, Japan's exuberant experiment in freedom and modernity came to an end.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/history/taisho-era-end-christmas-1926/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/history/taisho-era-end-christmas-1926/"
+      }
+    ],
+    "score": 3,
+    "customHook": "The brief, bright promise of Taisho Japan.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T23:57:20.437547Z"
+  },
+  {
+    "id": "gh-400062163",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Seoul court orders 28 months' jail for Unification Church leader",
+    "summary": "A South Korean appeals court on Thursday handed a 28-month jail sentence to Unification Church leader ‌Han Hak-ja, increasing a lower court's two-year term, over efforts to gain…",
+    "url": "https://japantoday.com/category/world/seoul-court-orders-28-months%27-jail-for-unification-church-leader1",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/world/seoul-court-orders-28-months%27-jail-for-unification-church-leader1"
+      }
+    ],
+    "score": 3,
+    "customHook": "Seoul court orders 28 months' jail for Unification Church leader.",
+    "hasImage": false,
+    "pubDate": "2026-12-24T23:57:19.625946Z"
+  },
+  {
+    "id": "gh-36773388",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+    "summary": " Internal memo said military brass had approved 800 flight mission hours for support for next year   Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcement ( ICE ) deportation flight",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights"
+      }
+    ],
+    "score": 3,
+    "customHook": "Hegseth reportedly approves Pentagon support for ICE deportation flights.",
+    "hasImage": false,
+    "pubDate": "2026-12-24T23:57:18.103322Z"
+  },
+  {
     "id": "gh-31514613",
     "source": "Guardian US",
     "region": "Global",
