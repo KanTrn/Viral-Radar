@@ -1,5 +1,23 @@
 [
   {
+    "id": "gh-31514613",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+    "summary": " Leavenworth, Washington, has built its entire identity, and its economy, around delivering a winter fantasy  For millions of Americans, the quintessential holiday postcard includes twinkling lights, alpine rooftops and a fresh blanket of s",
+    "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change"
+      }
+    ],
+    "score": 3,
+    "customHook": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are.",
+    "hasImage": false,
+    "pubDate": "2026-12-24T19:49:50.730202Z"
+  },
+  {
     "id": "gh-875530146",
     "source": "The Japan Times",
     "region": "Global",
