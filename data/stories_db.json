@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-360552787",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Rams and Seahawks eye playoffs in crucial Christmas Day showdown",
+    "summary": "The Rams are coming off a 30-23 victory against the Dallas Cowboys, while the Seahawks have won three straight games.",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/24/more-sports/seahawks-rams-christmas-day/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/24/more-sports/seahawks-rams-christmas-day/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Rams and Seahawks eye playoffs in crucial Christmas Day showdown.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T05:52:05.217422Z"
+  },
+  {
+    "id": "gh-311851046",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "China party expels former Chongqing mayor, citing graft and ‘political’ books",
+    "summary": "A yearslong anti-graft campaign has ensnared millions within China's vast bureaucracy and has seen hundreds of top officials purged.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/china-chongqing-mayor-corruption/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/24/asia-pacific/politics/china-chongqing-mayor-corruption/"
+      }
+    ],
+    "score": 3,
+    "customHook": "China party expels former Chongqing mayor, citing graft and ‘political’ books.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T05:52:05.215329Z"
+  },
+  {
+    "id": "gh-953930225",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "How to transform yourself into a Christmas tree with stuff from Daiso or other 100 yen shops",
+    "summary": "’Tis always the season for wondering at all you can do with the amazing selection at Japan’s bargain treasure troves. Christmas comes with some complicated circumstances in Japan, and we’re not just talking about whether to order the countr",
+    "url": "https://soranews24.com/2026/12/24/how-to-transform-yourself-into-a-christmas-tree-with-stuff-from-daiso-or-other-100-yen-shops/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/24/how-to-transform-yourself-into-a-christmas-tree-with-stuff-from-daiso-or-other-100-yen-shops/"
+      }
+    ],
+    "score": 3,
+    "customHook": "How to transform yourself into a Christmas tree with stuff from Daiso.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T05:52:03.574593Z"
+  },
+  {
+    "id": "gh-753292365",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "7-Eleven Japan is going to start baking its own Japanese sweets in-store",
+    "summary": "7-Eleven Japan’s Seven Cafe Bakery is in a traditional Japanese dessert mood. Have you ever had a friend who gave baking a try and then got really, really into it? We do, and our friend’s name is 7-Eleven Japan. The convenience store chain ",
+    "url": "https://soranews24.com/2026/12/24/7-eleven-japan-is-going-to-start-baking-its-own-japanese-sweets-in-store/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/24/7-eleven-japan-is-going-to-start-baking-its-own-japanese-sweets-in-store/"
+      }
+    ],
+    "score": 3,
+    "customHook": "7-Eleven Japan is going to start baking its own Japanese sweets in-store.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T05:52:03.572034Z"
+  },
+  {
+    "id": "gh-375466490",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Man’s undying love for his wife; overnight ice rink: China’s viral stories of 2026",
+    "summary": "We have put together 10 trending stories that went viral in China and resonated with our readers in 2026. If you would like to see more of our reporting, please consider subscribing.\n1. Chinese man, 82, travels 12 hours daily for 105 days t",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377461/mans-undying-love-his-wife-overnight-ice-rink-chinas-viral-stories-2026",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377461/mans-undying-love-his-wife-overnight-ice-rink-chinas-viral-stories-2026"
+      }
+    ],
+    "score": 3,
+    "customHook": "Man’s undying love for his wife; overnight ice rink: China’s viral stories.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T05:52:03.280574Z"
+  },
+  {
+    "id": "gh-104578109",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese student saves collapsed classmate using CPR learned from doctor parents",
+    "summary": "A secondary school student in central China has won widespread praise for saving a schoolmate’s life by kneeling on the ground and performing cardiopulmonary resuscitation (CPR) for 10 minutes.\n“If I had responded a bit more slowly, she mig",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379198/chinese-student-saves-collapsed-classmate-using-cpr-learned-doctor-parents",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379198/chinese-student-saves-collapsed-classmate-using-cpr-learned-doctor-parents"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese student saves collapsed classmate using CPR learned from doctor parents.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T05:52:03.277927Z"
+  },
+  {
     "id": "gh-480271658",
     "source": "Japan Today",
     "region": "Global",
@@ -5792,6 +5900,10 @@
       {
         "label": "The Japan Times",
         "url": "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/drivers-license-personal-information/"
+      },
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/society/japan-police-improper-drivers-license-use/"
       }
     ],
     "score": 3,
