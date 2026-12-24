@@ -1,5 +1,149 @@
 [
   {
+    "id": "gh-875530146",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "1.8 million in Okinawa likely affected by PFAS-polluted water, report finds",
+    "summary": "High levels of PFAS, a group of chemical compounds linked to cancer and other health risks, have frequently been detected around U.S. bases.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/us-pfas-polluted-water-okinawa/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/us-pfas-polluted-water-okinawa/"
+      }
+    ],
+    "score": 3,
+    "customHook": "1.8 million in Okinawa likely affected by PFAS-polluted water, report finds.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T13:25:59.985198Z"
+  },
+  {
+    "id": "gh-249190353",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident",
+    "summary": "The presiding judge said the offense was particularly severe because it targeted the foundation of diplomatic relations.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/chinese-embassy-ruling/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/24/japan/crime-legal/chinese-embassy-ruling/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Ex-GSDF officer gets 18-month suspended sentence over Chinese Embassy incident.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T13:25:59.983285Z"
+  },
+  {
+    "id": "gh-814071623",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "2027: The year of unfinished wars?",
+    "summary": "The coming year will test whether U.S. President Donald Trump can turn military pressure into diplomatic breakthroughs.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/24/world/2027-year-unfinished-wars/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/24/world/2027-year-unfinished-wars/"
+      }
+    ],
+    "score": 3,
+    "customHook": "2027: The year of unfinished wars?.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T13:25:59.981375Z"
+  },
+  {
+    "id": "gh-433223445",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Toyota car sales fall for tenth month as China slump worsens",
+    "summary": "Toyota's sales in November, including those of subsidiary Daihatsu Motor, declined 7.8% from a year earlier to 890,849 units, it said Thursday.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/24/toyota-sales-fall-tenth-month/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Toyota car sales fall for tenth month as China slump worsens.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T13:25:59.979422Z"
+  },
+  {
+    "id": "gh-829544515",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+    "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "A stormy Christmas Eve and more travel disruption ahead for millions of.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T13:25:57.565510Z"
+  },
+  {
+    "id": "gh-190312522",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "'When will this finally end?': 19 killed in Ukraine hours before Christmas truce – video",
+    "summary": " Russia has attacked Ukraine with drones and ballistic missiles, killing at least 19 people, according to Ukrainian authorities, hours before a Christmas truce was due to take effect. Residents in Kyiv described their terror overnight after",
+    "url": "https://www.theguardian.com/world/video/2026/dec/23/when-will-this-finally-end-10-killed-in-ukraine-hours-before-christmas-truce-video",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/video/2026/dec/23/when-will-this-finally-end-10-killed-in-ukraine-hours-before-christmas-truce-video"
+      }
+    ],
+    "score": 3,
+    "customHook": "'When will this finally end?': 19 killed in Ukraine hours before Christmas.",
+    "hasImage": false,
+    "pubDate": "2026-12-24T13:25:57.449889Z"
+  },
+  {
+    "id": "gh-266416755",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+    "summary": " Scientists in Norway fit camera traps with CO 2  sensors to find out why the rodents sometimes abandon their winter tunnels en masse  Lemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a m",
+    "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow"
+      }
+    ],
+    "score": 3,
+    "customHook": "Lemmings don’t jump off cliffs, but could toxic air be driving them.",
+    "hasImage": false,
+    "pubDate": "2026-12-24T13:25:57.445227Z"
+  },
+  {
+    "id": "gh-119549568",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Sale of Meta smart glasses banned in Netherlands.",
+    "hasImage": true,
+    "pubDate": "2026-12-24T13:25:57.401274Z"
+  },
+  {
     "id": "gh-360552787",
     "source": "The Japan Times",
     "region": "Global",
