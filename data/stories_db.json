@@ -1,5 +1,41 @@
 [
   {
+    "id": "gh-662531908",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Final Fantasy’s Yoshitaka Amano designs statue to commemorate Japanese city’s 900th birthday",
+    "summary": "Images and local samurai lord and protector deity merge in legendary character designer’s latest creation. Very few character designers can boast a resume anywhere near as expansive and varied as that of Yoshitaka Amano. Best known internat",
+    "url": "https://soranews24.com/2026/12/26/final-fantasys-yoshitaka-amano-designs-statue-to-commemorate-japanese-citys-900th-birthday/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/26/final-fantasys-yoshitaka-amano-designs-statue-to-commemorate-japanese-citys-900th-birthday/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Final Fantasy’s Yoshitaka Amano designs statue to commemorate Japanese city’s 900th birthday.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T19:36:54.785885Z"
+  },
+  {
+    "id": "gh-560015047",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "US storms leave over 200,000 without power and travel disrupted on Christmas.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T19:36:53.681100Z"
+  },
+  {
     "id": "gh-417797175",
     "source": "The Japan Times",
     "region": "Global",
