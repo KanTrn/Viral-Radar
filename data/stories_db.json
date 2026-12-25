@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-568785821",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Imperial Brands warms to takeover bid by Altria Group and Japan Tobacco",
+    "summary": "The British company said a Christmas Eve \"put up or shut up\" deadline for a firm offer was extended to Jan. 15, to allow time for a deal to be struck.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/25/companies/imperial-brands-takeover-talks/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Imperial Brands warms to takeover bid by Altria Group and Japan Tobacco.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T05:33:14.275594Z"
+  },
+  {
+    "id": "gh-112618513",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Russia bars 16 executives of Japanese companies over Ukraine support",
+    "summary": "The entry bans are seen as retaliation for Japan's sanctions against Moscow, with the targets including the CEO of Terra Drone.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/russia-entry-bans-japanese-executives/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/russia-entry-bans-japanese-executives/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Russia bars 16 executives of Japanese companies over Ukraine support.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T05:33:14.273392Z"
+  },
+  {
+    "id": "gh-152867284",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker",
+    "summary": "U.S. Immigration and Customs Enforcement will be forced to reveal where it is holding thousands of detainees who are subject to final deportation orders, a judge ruled Thursday,…",
+    "url": "https://japantoday.com/category/world/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-%27disappeared%27-from-online-tracker",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/world/a-judge-orders-ice-to-restore-detainee-locations-after-immigrants-%27disappeared%27-from-online-tracker"
+      }
+    ],
+    "score": 3,
+    "customHook": "Judge orders ICE to restore detainee locations after immigrants 'disappeared' from online.",
+    "hasImage": false,
+    "pubDate": "2026-12-25T05:33:13.200435Z"
+  },
+  {
+    "id": "gh-436446172",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Iran, his watches and 'Home Alone 2.' What Trump told kids and service members on Christmas Eve",
+    "summary": "President Donald Trump marked Christmas Eve by speaking with children and members of the military, assuring the little ones that Santa was on his way and would soon…",
+    "url": "https://japantoday.com/category/world/iran-his-watches-and-%27home-alone-2.%27-what-trump-told-kids-and-service-members-on-christmas-eve",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/world/iran-his-watches-and-%27home-alone-2.%27-what-trump-told-kids-and-service-members-on-christmas-eve"
+      }
+    ],
+    "score": 3,
+    "customHook": "Iran, his watches and 'Home Alone 2.' What Trump told kids and.",
+    "hasImage": false,
+    "pubDate": "2026-12-25T05:33:13.198024Z"
+  },
+  {
+    "id": "gh-3228166",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Merry Christmas from SoraNews24!",
+    "summary": "Wherever you are in the world, if you’re on SoraNews24 right now, we want to say merry Christmas! In some ways, life in Japan can be very different from how it is in other countries. When you walk into 7-Eleven, there&#8217;s a chance that ",
+    "url": "https://soranews24.com/2026/12/25/merry-christmas-from-soranews24-9/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/25/merry-christmas-from-soranews24-9/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Merry Christmas from SoraNews24!.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T05:33:12.471081Z"
+  },
+  {
+    "id": "gh-300374395",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Lavish China dowry of 5 flats, 2 cars, 3kg gold, US$300,000 cash sparks hilarity online",
+    "summary": "A wedding in northern China, where the bride’s dowry was reportedly worth 30 million yuan (US$4.5 million), has raised eyebrows and sparked hilarious comments online.\nThe wedding was held in early December in Jarud Banner, a region inhabite",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379299/lavish-china-dowry-5-flats-2-cars-3kg-gold-us300000-cash-sparks-hilarity-online",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379299/lavish-china-dowry-5-flats-2-cars-3kg-gold-us300000-cash-sparks-hilarity-online"
+      }
+    ],
+    "score": 3,
+    "customHook": "Lavish China dowry of 5 flats, 2 cars, 3kg gold, US$300,000 cash.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T05:33:12.319485Z"
+  },
+  {
     "id": "gh-71603427",
     "source": "The Japan Times",
     "region": "Global",
