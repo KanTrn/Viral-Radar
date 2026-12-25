@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-417797175",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "C.J. Stroud throws late touchdown pass to help Texans sink Eagles",
+    "summary": "Neither offense clicked in the midst of a major winter storm as the teams combined for 17 punts before Marvin Harrison Jr. made a touchdown reception with 46 seconds left.",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/25/more-sports/texans-beat-eagles-nfl/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/25/more-sports/texans-beat-eagles-nfl/"
+      }
+    ],
+    "score": 3,
+    "customHook": "C.J. Stroud throws late touchdown pass to help Texans sink Eagles.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T13:13:43.525163Z"
+  },
+  {
+    "id": "gh-304477406",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Government group mulls hundreds of hours of education for those moving to Japan",
+    "summary": "Participation would be required in an effort to facilitate integration into Japanese society, the group said.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/language-lifestyle-program/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/language-lifestyle-program/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Government group mulls hundreds of hours of education for those moving to.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T13:13:43.523494Z"
+  },
+  {
+    "id": "gh-649079773",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Gov't approves record ¥151.66 tril budget; tax cut funding unclear",
+    "summary": "The Japanese cabinet on Friday approved a record 151.66 trillion yen budget for fiscal 2027, the third straight annual record, as the government boosts defense spending and investment…",
+    "url": "https://japantoday.com/category/politics/Gov%27t-approves-record-%C2%A5151.66-tril-budget-tax-cut-funding-unclear",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/politics/Gov%27t-approves-record-%C2%A5151.66-tril-budget-tax-cut-funding-unclear"
+      }
+    ],
+    "score": 3,
+    "customHook": "Gov't approves record ¥151.66 tril budget; tax cut funding unclear.",
+    "hasImage": false,
+    "pubDate": "2026-12-25T13:13:42.234537Z"
+  },
+  {
+    "id": "gh-789471908",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "China woman cares for 100 ‘family’ animals at derelict zoo costing US$45,000 a year to run",
+    "summary": "A dedicated zookeeper in central China refuses to abandon the more than 100 animals left inside a closed amusement park, continuing to care for them despite years of virtually no income.\nWei Xiuyun, 68, runs the zoo with her son at a defunc",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379348/china-woman-cares-100-family-animals-derelict-zoo-costing-us45000-year-run",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379348/china-woman-cares-100-family-animals-derelict-zoo-costing-us45000-year-run"
+      }
+    ],
+    "score": 3,
+    "customHook": "China woman cares for 100 ‘family’ animals at derelict zoo costing US$45,000.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T13:13:41.311547Z"
+  },
+  {
     "id": "gh-568785821",
     "source": "The Japan Times",
     "region": "Global",
