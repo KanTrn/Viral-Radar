@@ -1,5 +1,59 @@
 [
   {
+    "id": "gh-651762540",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Step-by-step rural revival on Ibaraki’s new ‘Long Trail’",
+    "summary": "Opened in September, the 320-kilometer Hitachi-no-kuni Long Trail has been described as Japan's longest loop route for hikers.",
+    "url": "https://www.japantimes.co.jp/life/2026/12/26/travel/mcelhinney-hitachi-no-kuni-long-trail-hiking-ibaraki-route-rural-life/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/life/2026/12/26/travel/mcelhinney-hitachi-no-kuni-long-trail-hiking-ibaraki-route-rural-life/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Step-by-step rural revival on Ibaraki’s new ‘Long Trail’.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T23:44:41.538144Z"
+  },
+  {
+    "id": "gh-336788886",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Personal info of 300,000 may have leaked from Japan's national ID portal",
+    "summary": "Personal information of some 300,000 people may have been leaked following unauthorized access to Japan's official online portal for national identification number cardholders, the Digital Agency said Friday,…",
+    "url": "https://japantoday.com/category/national/update4-personal-info-of-300-000-may-have-leaked-from-japan%27s-national-id-portal",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/national/update4-personal-info-of-300-000-may-have-leaked-from-japan%27s-national-id-portal"
+      }
+    ],
+    "score": 3,
+    "customHook": "Personal info of 300,000 may have leaked from Japan's national ID portal.",
+    "hasImage": false,
+    "pubDate": "2026-12-25T23:44:40.838721Z"
+  },
+  {
+    "id": "gh-200271343",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+    "summary": "Endangered pygmy hippos Iris and Corwin welcomed a calf at the Metro Richmond Zoo on 21 December.",
+    "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/c5zjjde47nwno?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Rare pygmy hippo born at Virginia zoo days before Christmas.",
+    "hasImage": true,
+    "pubDate": "2026-12-25T23:44:39.317451Z"
+  },
+  {
     "id": "gh-662531908",
     "source": "SoraNews24",
     "region": "Global",
