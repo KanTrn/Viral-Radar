@@ -1,5 +1,41 @@
 [
   {
+    "id": "gh-117755993",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "New-school Japanese crime group robs old-school yakuza, everyone arrested",
+    "summary": "All&#8217;s horrible that ends horrible. A buzzword being used a lot in Japanese news has been “tokuryu,” an abbreviation of “tokumei ryudogata hanzai group” or “anonymous, fluid criminal group.” Unlike Japan’s traditional and rigidly struc",
+    "url": "https://soranews24.com/2026/12/26/new-school-japanese-crime-group-robs-old-school-yakuza-everyone-arrested/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/26/new-school-japanese-crime-group-robs-old-school-yakuza-everyone-arrested/"
+      }
+    ],
+    "score": 3,
+    "customHook": "New-school Japanese crime group robs old-school yakuza, everyone arrested.",
+    "hasImage": true,
+    "pubDate": "2026-12-26T17:27:08.770498Z"
+  },
+  {
+    "id": "gh-16135491",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "‘They spew hate’: Texas Muslims on edge after mosque attacks and Islamophobic threats",
+    "summary": " Despite Democratic midterm successes, many wonder if political leaders are taking anti-Muslim hate seriously  Two mosques in Texas’s Rio Grande Valley were recently severely damaged by suspected arson, capping a year in which Muslim commun",
+    "url": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia"
+      }
+    ],
+    "score": 3,
+    "customHook": "‘They spew hate’: Texas Muslims on edge after mosque attacks and Islamophobic.",
+    "hasImage": false,
+    "pubDate": "2026-12-26T17:27:08.055308Z"
+  },
+  {
     "id": "gh-484168342",
     "source": "The Japan Times",
     "region": "Global",
