@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-484168342",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Average winter bonus at major Japanese firms hits record ¥1.04 million",
+    "summary": "The average bonus rose for the fifth straight year, reaching its highest level since comparable data began in 1981, according to a survey.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Average winter bonus at major Japanese firms hits record ¥1.04 million.",
+    "hasImage": true,
+    "pubDate": "2026-12-26T11:30:04.338488Z"
+  },
+  {
+    "id": "gh-660814358",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Attack by Boko Haram kills 56 Chadian soldiers; some 200 militia members also die",
+    "summary": "An attack by Boko Haram killed 56 Chadian soldiers and wounded 145 others, an army spokesperson said in a late Friday broadcast.\nThe attack happened on Thursday in…",
+    "url": "https://japantoday.com/category/world/an-attack-by-boko-haram-killed-56-chadian-soldiers-and-wounded-145-others-an-army-spokesperson-says",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/world/an-attack-by-boko-haram-killed-56-chadian-soldiers-and-wounded-145-others-an-army-spokesperson-says"
+      }
+    ],
+    "score": 3,
+    "customHook": "Attack by Boko Haram kills 56 Chadian soldiers; some 200 militia members.",
+    "hasImage": false,
+    "pubDate": "2026-12-26T11:30:03.521875Z"
+  },
+  {
+    "id": "gh-869542987",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese finger-dancer draws national fame as young fans rally behind viral act",
+    "summary": "A man in China who uses his nimble fingers to perform hand-shadow plays based on Chinese mythology and martial arts stories has become a social media sensation, with one of his videos garnering 14 million likes.\nThe finger-dance artist, who",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379389/chinese-finger-dancer-draws-national-fame-young-fans-rally-behind-viral-act",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379389/chinese-finger-dancer-draws-national-fame-young-fans-rally-behind-viral-act"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese finger-dancer draws national fame as young fans rally behind viral act.",
+    "hasImage": true,
+    "pubDate": "2026-12-26T11:30:02.708650Z"
+  },
+  {
+    "id": "gh-473783229",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+    "summary": " Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as art  In the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, ",
+    "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori"
+      }
+    ],
+    "score": 3,
+    "customHook": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?.",
+    "hasImage": false,
+    "pubDate": "2026-12-26T11:30:01.755362Z"
+  },
+  {
     "id": "gh-651762540",
     "source": "The Japan Times",
     "region": "Global",
