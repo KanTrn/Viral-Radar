@@ -1,5 +1,41 @@
 [
   {
+    "id": "gh-425686259",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+    "summary": "Kyiv and European countries had called for the Christmas truce — the first of three U.S.-brokered pauses in fighting — to be extended.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Zelenskyy warns of Russia strikes before New Year as thousands without heating.",
+    "hasImage": true,
+    "pubDate": "2026-12-27T01:14:59.840514Z"
+  },
+  {
+    "id": "gh-28913383",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "From Hungary to Brazil: A closer look at the year in populism",
+    "summary": "In 2026, there were multiple defeats for figures who had seemed destined to win office, either through poll-rigging or ingenious political strategies.",
+    "url": "https://www.japantimes.co.jp/commentary/2026/12/27/world/year-in-populism/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/commentary/2026/12/27/world/year-in-populism/"
+      }
+    ],
+    "score": 3,
+    "customHook": "From Hungary to Brazil: A closer look at the year in populism.",
+    "hasImage": true,
+    "pubDate": "2026-12-27T01:14:59.838552Z"
+  },
+  {
     "id": "gh-701419873",
     "source": "Japan Today",
     "region": "Global",
