@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-320792386",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan to examine AI use in suicide prevention",
+    "summary": "A pilot project involving private-sector organizations will begin in fiscal 2027 to explore ways to use AI for suicide prevention.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-ai-use-suicide-prevention/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-ai-use-suicide-prevention/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan to examine AI use in suicide prevention.",
+    "hasImage": true,
+    "pubDate": "2026-12-27T15:55:08.717449Z"
+  },
+  {
+    "id": "gh-185082516",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Organ donations from brain-dead donors hit record high in Japan",
+    "summary": "Next year marks the 30th anniversary of the enactment of Japan's organ transplant law, which enables organ donation following brain death.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/science-health/japan-organ-donations-record-high/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/science-health/japan-organ-donations-record-high/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Organ donations from brain-dead donors hit record high in Japan.",
+    "hasImage": true,
+    "pubDate": "2026-12-27T15:55:08.715547Z"
+  },
+  {
+    "id": "gh-996718123",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "7-Eleven Japan’s New Year’s lucky bag literally gives away the store with awesome mini shop clock",
+    "summary": "Never miss the time for your snack break again with this minature desktop combini. It took me a long time to come around the idea of Japanese stores’ New Year’s lucky bags/fukubukuro. My first experience with them were as a college student,",
+    "url": "https://soranews24.com/2026/12/28/7-eleven-japans-new-years-lucky-bag-literally-gives-away-the-store-with-awesome-mini-shop-clock/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/28/7-eleven-japans-new-years-lucky-bag-literally-gives-away-the-store-with-awesome-mini-shop-clock/"
+      }
+    ],
+    "score": 3,
+    "customHook": "7-Eleven Japan’s New Year’s lucky bag literally gives away the store with.",
+    "hasImage": true,
+    "pubDate": "2026-12-27T15:55:06.426549Z"
+  },
+  {
+    "id": "gh-345919807",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese man raises ‘music chickens’ that listen to classical tunes while roaming forest",
+    "summary": "A music graduate student from eastern China has put his studies on hold to raise musical chickens in his hometown, boosting local tourism and village incomes.\nLi Tianhao, 28, from Zhejiang province, was pursuing a master’s degree in music e",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379451/chinese-man-raises-music-chickens-listen-classical-tunes-while-roaming-forest",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379451/chinese-man-raises-music-chickens-listen-classical-tunes-while-roaming-forest"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese man raises ‘music chickens’ that listen to classical tunes while roaming.",
+    "hasImage": true,
+    "pubDate": "2026-12-27T15:55:06.228010Z"
+  },
+  {
+    "id": "gh-218286555",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
+    "summary": " Authorities say the police officer who fatally shot Katie Timmerman in a grocery store parking lot was put on leave  Oregon authorities have said there is video of the recent deadly police shooting that  killed  a 26-year-old woman in the ",
+    "url": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video"
+      }
+    ],
+    "score": 3,
+    "customHook": "Oregon police confirm there is video of officer shooting woman dead in.",
+    "hasImage": false,
+    "pubDate": "2026-12-27T15:55:05.638180Z"
+  },
+  {
+    "id": "gh-533866477",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Was 2026 the beginning  of a progressive revival? – video",
+    "summary": " In Brazil, Israel, Serbia and the US, pivotal elections in the autumn saw a surge in the success of grassroots activism pushing back against authoritarianism. A few months earlier, Viktor Orbán was ousted as the nationalist leader of Hunga",
+    "url": "https://www.theguardian.com/world/video/2026/dec/23/was-2026-the-beginning-of-a-progressive-revival-video",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/world/video/2026/dec/23/was-2026-the-beginning-of-a-progressive-revival-video"
+      }
+    ],
+    "score": 3,
+    "customHook": "Was 2026 the beginning of a progressive revival? – video.",
+    "hasImage": false,
+    "pubDate": "2026-12-27T15:55:05.244955Z"
+  },
+  {
     "id": "gh-683278895",
     "source": "The Japan Times",
     "region": "Global",
