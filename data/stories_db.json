@@ -1,5 +1,41 @@
 [
   {
+    "id": "gh-683278895",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan designates 35 more airports and seaports for use by SDF",
+    "summary": "The latest designations were approved Friday, bringing the total number of designated facilities to 42 airports and 50 ports.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-airports-ports-defense-use/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/japan-airports-ports-defense-use/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan designates 35 more airports and seaports for use by SDF.",
+    "hasImage": true,
+    "pubDate": "2026-12-27T08:22:09.327702Z"
+  },
+  {
+    "id": "gh-45718672",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Thousands rally against Israel’s new government, sparking clashes with police",
+    "summary": "Police said that 31 officers were wounded and 29 protesters had been arrested during the altercations as protests turned violent.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/27/world/politics/israel-government-rally-clashes/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Thousands rally against Israel’s new government, sparking clashes with police.",
+    "hasImage": true,
+    "pubDate": "2026-12-27T08:22:09.325535Z"
+  },
+  {
     "id": "gh-425686259",
     "source": "The Japan Times",
     "region": "Global",
