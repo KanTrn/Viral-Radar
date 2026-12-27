@@ -1,5 +1,23 @@
 [
   {
+    "id": "gh-129574167",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Suntory releases new canned Yamazaki whisky cocktail in Japan, but is it worth its high price?",
+    "summary": "We taste-test the newest edition of Suntory’s high-priced, high-convenience year-end Yamazaki offering. We’re in the middle of a special time of year right now. Even if the last 11 months have been hectic and stressful, many people currentl",
+    "url": "https://soranews24.com/2026/12/28/suntory-releases-new-canned-yamazaki-whisky-cocktail-in-japan-but-is-it-worth-its-high-price/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/28/suntory-releases-new-canned-yamazaki-whisky-cocktail-in-japan-but-is-it-worth-its-high-price/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Suntory releases new canned Yamazaki whisky cocktail in Japan, but is it.",
+    "hasImage": true,
+    "pubDate": "2026-12-27T20:26:38.900431Z"
+  },
+  {
     "id": "gh-320792386",
     "source": "The Japan Times",
     "region": "Global",
