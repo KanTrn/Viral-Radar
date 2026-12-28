@@ -1,5 +1,59 @@
 [
   {
+    "id": "gh-190243818",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people",
+    "summary": "A stampede in Cameroon’s capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday. It was the second show…",
+    "url": "https://japantoday.com/category/world/several-killed-in-stampede-ahead-of-french-rapper-tiakola%27s-concert-in-cameroon",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/world/several-killed-in-stampede-ahead-of-french-rapper-tiakola%27s-concert-in-cameroon"
+      }
+    ],
+    "score": 3,
+    "customHook": "Stampede ahead of French rapper Tiakola's concert in Cameroon kills at least.",
+    "hasImage": false,
+    "pubDate": "2026-12-28T00:42:06.281248Z"
+  },
+  {
+    "id": "gh-382849584",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Trump says he plans to ban US cash transfers to Somalia",
+    "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+    "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Trump says he plans to ban US cash transfers to Somalia.",
+    "hasImage": true,
+    "pubDate": "2026-12-28T00:42:04.105332Z"
+  },
+  {
+    "id": "gh-350475767",
+    "source": "BBC Europe",
+    "region": "Global",
+    "title": "Historic Paris BHV department store closes after 170 years",
+    "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC Europe",
+        "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Historic Paris BHV department store closes after 170 years.",
+    "hasImage": true,
+    "pubDate": "2026-12-28T00:42:03.647197Z"
+  },
+  {
     "id": "gh-129574167",
     "source": "SoraNews24",
     "region": "Global",
