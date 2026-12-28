@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-849593696",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan’s factory output shows gains despite uncertainty over AI boom outlook",
+    "summary": "Bank of Japan Gov. Kazuo Ueda has identified the global artificial intelligence boom as a key factor for the timing and pace of further rate hikes.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/28/economy/factory-output-november-ai/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/28/economy/factory-output-november-ai/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan’s factory output shows gains despite uncertainty over AI boom outlook.",
+    "hasImage": true,
+    "pubDate": "2026-12-28T07:48:53.870704Z"
+  },
+  {
+    "id": "gh-381533168",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Singapore charges Megaspeed with financial crimes",
+    "summary": "Singapore police and customs authorities have been investigating Megaspeed since February 2025 over possible violations of domestic laws.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Singapore charges Megaspeed with financial crimes.",
+    "hasImage": true,
+    "pubDate": "2026-12-28T07:48:53.867148Z"
+  },
+  {
+    "id": "gh-947495665",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "‘Rice Trains for Hokkaido’ project 70 years ago helped feed farmers",
+    "summary": "In 1956, The Japan Times helped organize rice donations to farmers in Hokkaido struggling after a devastatingly bad harvest.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/rice-train-campaign/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/rice-train-campaign/"
+      }
+    ],
+    "score": 3,
+    "customHook": "‘Rice Trains for Hokkaido’ project 70 years ago helped feed farmers.",
+    "hasImage": true,
+    "pubDate": "2026-12-28T07:48:53.863981Z"
+  },
+  {
+    "id": "gh-935334121",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Japan’s “Cyber Village” project from the ’90s has a complicated legacy",
+    "summary": "It took a Cyber Village to raise a child. The year was 1996. A brand-new set of games called Pokémon Red &#38; Green debuted in Japan, featuring a plucky upstart named Pikachu, who after losing a few pounds, would take the world by storm, a",
+    "url": "https://soranews24.com/2026/12/28/japans-cyber-village-project-from-the-90s-has-a-complicated-legacy/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/28/japans-cyber-village-project-from-the-90s-has-a-complicated-legacy/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan’s “Cyber Village” project from the ’90s has a complicated legacy.",
+    "hasImage": true,
+    "pubDate": "2026-12-28T07:48:52.414787Z"
+  },
+  {
     "id": "gh-190243818",
     "source": "Japan Today",
     "region": "Global",
