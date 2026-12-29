@@ -1,5 +1,149 @@
 [
   {
+    "id": "gh-672652831",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Lions down Giants to set up Bears showdown",
+    "summary": "Lions quarterback Jared Goff finished with 275 passing yards and threw one touchdown to running back Jahmyr Gibbs, who rushed for another touchdown.",
+    "url": "https://www.japantimes.co.jp/sports/2026/12/29/more-sports/lions-giants-mnf/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/sports/2026/12/29/more-sports/lions-giants-mnf/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Lions down Giants to set up Bears showdown.",
+    "hasImage": true,
+    "pubDate": "2026-12-29T10:31:38.809337Z"
+  },
+  {
+    "id": "gh-221196828",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan M&A deals hit record high for third consecutive year",
+    "summary": "The number of mergers and acquisitions in Japan hit a record high for the third straight year in 2026, led by publicly traded companies and investment funds as well as deals related to business succession.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/29/companies/2026-japan-firms-ma-deals/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/29/companies/2026-japan-firms-ma-deals/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan M&A deals hit record high for third consecutive year.",
+    "hasImage": true,
+    "pubDate": "2026-12-29T10:31:38.807525Z"
+  },
+  {
+    "id": "gh-629104285",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Prices of 4,445 food and drink products set to rise in first quarter of 2027",
+    "summary": "Through the whole of 2026, the total number of items whose prices rose reached 20,368, surpassing 20,000 for the second consecutive year.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/29/economy/japan-food-prices-hike-january-march/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/29/economy/japan-food-prices-hike-january-march/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Prices of 4,445 food and drink products set to rise in first.",
+    "hasImage": true,
+    "pubDate": "2026-12-29T10:31:38.805691Z"
+  },
+  {
+    "id": "gh-364137809",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Sony cracks down on viral AI-generated ‘Demon Slayer’ fan movie",
+    "summary": "A fan used storylines from the manga series' completed arc to produce an imagined sequel to the blockbuster hit anime released in 2025.",
+    "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Sony cracks down on viral AI-generated ‘Demon Slayer’ fan movie.",
+    "hasImage": true,
+    "pubDate": "2026-12-29T10:31:38.803812Z"
+  },
+  {
+    "id": "gh-484908391",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Sister of victim in Setagaya family murder case speaks of grief 26 years on",
+    "summary": "Mikio Miyazawa, his wife, Yasuko, their daughter, Niina, and their son, Rei, were killed at their home in the high-profile case that remains unsolved.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/crime-legal/sister-setagaya-murder-grief/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/crime-legal/sister-setagaya-murder-grief/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Sister of victim in Setagaya family murder case speaks of grief 26.",
+    "hasImage": true,
+    "pubDate": "2026-12-29T10:31:38.801841Z"
+  },
+  {
+    "id": "gh-922022470",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
+    "summary": "The U.S. attack on an island nation just off its shores came only hours after Trump referred to Taiwan as being part of China.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/29/asia-pacific/politics/trump-china-taiwan-cuba/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift.",
+    "hasImage": true,
+    "pubDate": "2026-12-29T10:31:38.799946Z"
+  },
+  {
+    "id": "gh-810967184",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Box-office clout isn’t the only thing ‘Vivant’ and ‘Avengers’ have in common",
+    "summary": "One is essentially a feature-length TV special. The other reportedly cost $400 million. Both say something about where blockbuster cinema may be headed.",
+    "url": "https://www.japantimes.co.jp/culture/2026/12/29/film/vivant-avengers-doomsday-blockbuster-cinema/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/culture/2026/12/29/film/vivant-avengers-doomsday-blockbuster-cinema/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Box-office clout isn’t the only thing ‘Vivant’ and ‘Avengers’ have in common.",
+    "hasImage": true,
+    "pubDate": "2026-12-29T10:31:38.797850Z"
+  },
+  {
+    "id": "gh-734143966",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Man arrested for allegedly attempting to kill upstairs neighbor with hammer",
+    "summary": "Police in Sapporo have arrested a 28-year-old man on suspicion of attempted murder after he hit his 72-year-old upstairs neighbor on the head several times with a hammer.…",
+    "url": "https://japantoday.com/category/crime/man-arrested-for-allegedly-attempting-to-kill-upstairs-neighbor-with-hammer",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/crime/man-arrested-for-allegedly-attempting-to-kill-upstairs-neighbor-with-hammer"
+      }
+    ],
+    "score": 3,
+    "customHook": "Man arrested for allegedly attempting to kill upstairs neighbor with hammer.",
+    "hasImage": false,
+    "pubDate": "2026-12-29T10:31:37.806661Z"
+  },
+  {
     "id": "gh-480593784",
     "source": "The Japan Times",
     "region": "Global",
