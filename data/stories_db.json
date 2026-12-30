@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-797789335",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "China’s top 5 archaeology finds of 2026: from Terracotta armour to Great Wall risks and AI",
+    "summary": "China has one of the world’s most vibrant archaeology fields. With thousands of years of history, it is never short of new and exciting discoveries.\nAs the year draws to a close, the SCMP looks back at some of the most interesting, impactfu",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379836/chinas-top-5-archaeology-finds-2026-terracotta-armour-great-wall-risks-and-ai",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379836/chinas-top-5-archaeology-finds-2026-terracotta-armour-great-wall-risks-and-ai"
+      }
+    ],
+    "score": 3,
+    "customHook": "China’s top 5 archaeology finds of 2026: from Terracotta armour to Great.",
+    "hasImage": true,
+    "pubDate": "2026-12-30T15:50:32.256407Z"
+  },
+  {
+    "id": "gh-914415421",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Google says cutting-edge AI code stolen in Christmas hack.",
+    "hasImage": true,
+    "pubDate": "2026-12-30T15:50:31.524152Z"
+  },
+  {
+    "id": "gh-692048625",
+    "source": "Notes From Poland",
+    "region": "Global",
+    "title": "Polish deputy minister leaves government after losing appeal against lawsuit",
+    "summary": "Władysław Teofil Bartoszewski was ordered to repay 13 million zloty (€2.9 million) that he was accused of misappropriating.",
+    "url": "https://notesfrompoland.com/2026/12/30/polish-deputy-minister-leaves-government-after-losing-appeal-against-lawsuit/",
+    "links": [
+      {
+        "label": "Notes From Poland",
+        "url": "https://notesfrompoland.com/2026/12/30/polish-deputy-minister-leaves-government-after-losing-appeal-against-lawsuit/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Polish deputy minister leaves government after losing appeal against lawsuit.",
+    "hasImage": false,
+    "pubDate": "2026-12-30T15:50:31.199517Z"
+  },
+  {
+    "id": "gh-641899071",
+    "source": "Guardian Europe",
+    "region": "Global",
+    "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+    "summary": " Retailer sold 6.2m bottles of sparkling wine, 30m mince pies, 47m pigs in blankets and 500,000 fresh turkey items  Aldi’s festive takings flatlined this December in Great Britain despite making a record number of transactions, as heavy pri",
+    "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+    "links": [
+      {
+        "label": "Guardian Europe",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions"
+      }
+    ],
+    "score": 3,
+    "customHook": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions.",
+    "hasImage": false,
+    "pubDate": "2026-12-30T15:50:30.982792Z"
+  },
+  {
     "id": "gh-331341408",
     "source": "The Japan Times",
     "region": "Global",
