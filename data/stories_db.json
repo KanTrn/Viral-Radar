@@ -1,5 +1,41 @@
 [
   {
+    "id": "gh-463983442",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Man apprehended after parachuting from Leaning Tower of Pisa",
+    "summary": "  Italian police apprehended a 32-year-old man after he parachuted from the Leaning Tower of Pisa and fled the scene in front of astonished tourists.",
+    "url": "https://www.upi.com/Odd_News/2026/12/29/italy-leaning-tower-pisa-BASE-jump/9481798584228/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/29/italy-leaning-tower-pisa-BASE-jump/9481798584228/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Man apprehended after parachuting from Leaning Tower of Pisa.",
+    "hasImage": true,
+    "pubDate": "2026-12-30T00:11:22.987745Z"
+  },
+  {
+    "id": "gh-79191248",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "New Harry Potter series weaves record ratings magic for HBO",
+    "summary": "A new television adaptation of Harry Potter has broken streaming records for owner HBO, with 46.8 million viewers watching worldwide in the first three days of its release,…",
+    "url": "https://japantoday.com/category/entertainment/new-harry-potter-series-weaves-record-ratings-magic-for-hbo",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/entertainment/new-harry-potter-series-weaves-record-ratings-magic-for-hbo"
+      }
+    ],
+    "score": 3,
+    "customHook": "New Harry Potter series weaves record ratings magic for HBO.",
+    "hasImage": false,
+    "pubDate": "2026-12-30T00:11:22.206397Z"
+  },
+  {
     "id": "gh-674728939",
     "source": "UPI Odd News",
     "region": "Global",
