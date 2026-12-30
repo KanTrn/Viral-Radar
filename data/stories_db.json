@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-824806651",
+    "source": "UPI Odd News",
+    "region": "Global",
+    "title": "Coffee craving leads Maryland man to $1M lottery prize",
+    "summary": "  A Maryland man credited a craving for coffee with earning him a $1 million prize from a scratch-off lottery ticket.",
+    "url": "https://www.upi.com/Odd_News/2026/12/30/lotto-maryland-lottery-coffee-craving/2331798650755/",
+    "links": [
+      {
+        "label": "UPI Odd News",
+        "url": "https://www.upi.com/Odd_News/2026/12/30/lotto-maryland-lottery-coffee-craving/2331798650755/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Coffee craving leads Maryland man to $1M lottery prize.",
+    "hasImage": true,
+    "pubDate": "2026-12-30T21:51:43.691346Z"
+  },
+  {
+    "id": "gh-554463520",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Muji Japan moves 2027 Fukukan lottery offline, raising concerns over resellers",
+    "summary": "Online security takes priority over anti-resale measures this year. At the start of every year, when stores around Japan begin selling fukubukuro (&#8220;lucky bags&#8221;), Muji releases its popular Fukukan (&#8220;Lucky Can&#8221;). Insid",
+    "url": "https://soranews24.com/2026/12/31/muji-japan-moves-2027-fukukan-lottery-offline-raising-concerns-over-resellers/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/31/muji-japan-moves-2027-fukukan-lottery-offline-raising-concerns-over-resellers/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Muji Japan moves 2027 Fukukan lottery offline, raising concerns over resellers.",
+    "hasImage": true,
+    "pubDate": "2026-12-30T21:51:42.132167Z"
+  },
+  {
+    "id": "gh-650520200",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac",
+    "summary": "Both pilots ejected the Taiwan-owned F-16 military planes without injuries but are undergoing further medical evaluation.",
+    "url": "https://www.bbc.co.uk/news/videos/cmq880kd3g8go?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/cmq880kd3g8go?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Watch: Two fighter jets catch fire after collision at Arizona airport tarmac.",
+    "hasImage": true,
+    "pubDate": "2026-12-30T21:51:41.202637Z"
+  },
+  {
+    "id": "gh-40635792",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+    "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Snapchat owner agrees to pay up to $500m in US child safety.",
+    "hasImage": true,
+    "pubDate": "2026-12-30T21:51:41.198747Z"
+  },
+  {
     "id": "gh-797789335",
     "source": "SCMP People & Culture",
     "region": "Global",
