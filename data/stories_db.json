@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-387153521",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Xi has reasons to wait on Taiwan despite Trump invasion warning",
+    "summary": "Though U.S. President Donald Trump has reportedly called a Chinese invasion of Taiwan \"inevitable,\" there are good reasons to wait.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/politics/xi-taiwan-trump-invasion-warning/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/politics/xi-taiwan-trump-invasion-warning/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Xi has reasons to wait on Taiwan despite Trump invasion warning.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T02:14:37.285665Z"
+  },
+  {
+    "id": "gh-110998663",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Liberal democracy is working",
+    "summary": "The lesson of 2026 — and the conviction we should carry into 2027 — is that certain obituaries for liberal democracy have been premature.",
+    "url": "https://www.japantimes.co.jp/commentary/2026/12/31/world/liberal-democracy-working/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/commentary/2026/12/31/world/liberal-democracy-working/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Liberal democracy is working.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T02:14:37.283333Z"
+  },
+  {
+    "id": "gh-58106266",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Tenkaippin’s 55th-anniversary ramen lucky bag is surprisingly light, but still packs a punch",
+    "summary": "This ramen chain is known for its strong flavours, but its fukubukuro takes us to lighter places. There are many types of ramen served at ramen chains in Japan, but for a lot of locals like our own reporter Takuya Inaba, the best-tasting on",
+    "url": "https://soranews24.com/2026/12/31/tenkaippins-55th-anniversary-ramen-lucky-bag-is-surprisingly-light-but-still-packs-a-punch/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/31/tenkaippins-55th-anniversary-ramen-lucky-bag-is-surprisingly-light-but-still-packs-a-punch/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Tenkaippin’s 55th-anniversary ramen lucky bag is surprisingly light, but still packs a.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T02:14:34.981679Z"
+  },
+  {
+    "id": "gh-133528169",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese mum who funded daughters’ university degrees via sex work killed by client over US$15 fee",
+    "summary": "A 53-year-old woman who supported her three daughters’ higher education through sex work was strangled to death by a client during a dispute over a 100-yuan (US$15) fee.\nThe case attracted widespread attention in mainland China after Guangd",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379853/chinese-mum-who-funded-daughters-university-degrees-sex-work-killed-client-over-us15-fee",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3379853/chinese-mum-who-funded-daughters-university-degrees-sex-work-killed-client-over-us15-fee"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese mum who funded daughters’ university degrees via sex work killed by.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T02:14:34.816122Z"
+  },
+  {
     "id": "gh-824806651",
     "source": "UPI Odd News",
     "region": "Global",
