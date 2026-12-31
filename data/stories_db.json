@@ -1,5 +1,113 @@
 [
   {
+    "id": "gh-367297265",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "For Takaichi, 2027 to decide trajectory of her premiership",
+    "summary": "Whether Takaichi can translate her domestic political strength into shaping the strategic environment will be a key question in the year ahead.",
+    "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/politics/japan-sanae-takaichi-2027/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2026/12/31/japan/politics/japan-sanae-takaichi-2027/"
+      }
+    ],
+    "score": 3,
+    "customHook": "For Takaichi, 2027 to decide trajectory of her premiership.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T10:19:15.294773Z"
+  },
+  {
+    "id": "gh-122029562",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+    "summary": "The measure comes after U.S. lawmakers sounded the alarm on national security and job concerns.",
+    "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2026/12/31/trump-ban-chinese-cars-2042/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Trump signs legislation to ban Chinese cars through at least 2042.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T10:19:15.292304Z"
+  },
+  {
+    "id": "gh-836845150",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Bodies of 2 adults, 2 children found at home in apparent murder-suicide",
+    "summary": "Police in Chiba City said that a man, his wife and their two children, whose bodies were found in their home in Chiba City on Dec 28, are…",
+    "url": "https://japantoday.com/category/crime/bodies-of-2-adults-2-children-found-at-home-in-apparent-murder-suicide",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/crime/bodies-of-2-adults-2-children-found-at-home-in-apparent-murder-suicide"
+      }
+    ],
+    "score": 3,
+    "customHook": "Bodies of 2 adults, 2 children found at home in apparent murder-suicide.",
+    "hasImage": false,
+    "pubDate": "2026-12-31T10:19:14.597567Z"
+  },
+  {
+    "id": "gh-313605786",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "ANA releases a 2027 lucky bag that takes an adventurous approach to airline meals",
+    "summary": "Enjoy in-flight meals without stepping into an airplane.  Japan&#8217;s fukubukuro (&#8220;lucky bag&#8220;) season is now taking flight, and our team has been hard at work rifling through bags and opening boxes so you can see what lies ins",
+    "url": "https://soranews24.com/2026/12/31/ana-releases-a-2027-lucky-bag-that-takes-an-adventurous-approach-to-airline-meals/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/31/ana-releases-a-2027-lucky-bag-that-takes-an-adventurous-approach-to-airline-meals/"
+      }
+    ],
+    "score": 3,
+    "customHook": "ANA releases a 2027 lucky bag that takes an adventurous approach to.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T10:19:13.910152Z"
+  },
+  {
+    "id": "gh-689997078",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Top 5 Starbucks Japan Frappuccinos we’d love to drink again: 2026 was all about nostalgia with a twist",
+    "summary": "From luxurious chocolate and espresso to fruity favourites with a fresh spin, these were some of the year&#8217;s best Frappuccinos. It’s been a whirlwind of a year, with good times, bad times, and a whole lot of moments that left us feelin",
+    "url": "https://soranews24.com/2026/12/31/top-5-starbucks-japan-frappuccinos-wed-love-to-drink-again-2026-was-all-about-nostalgia-with-a-twist/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/31/top-5-starbucks-japan-frappuccinos-wed-love-to-drink-again-2026-was-all-about-nostalgia-with-a-twist/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Top 5 Starbucks Japan Frappuccinos we’d love to drink again: 2026 was.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T10:19:13.907719Z"
+  },
+  {
+    "id": "gh-445044276",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Retired Chinese forensic doctor unafraid of bounty, turns decades of lessons into bestsellers",
+    "summary": "A veteran Chinese forensic doctor says he has a bounty on his head for daring to speak the truth, but insists he is unafraid because he has “lived a fulfilling life.”\nLiu Liang, 65, retired from the Department of Forensic Medicine at Huazho",
+    "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3379957/retired-chinese-forensic-doctor-unafraid-bounty-turns-decades-lessons-bestsellers",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/china-personalities/article/3379957/retired-chinese-forensic-doctor-unafraid-bounty-turns-decades-lessons-bestsellers"
+      }
+    ],
+    "score": 3,
+    "customHook": "Retired Chinese forensic doctor unafraid of bounty, turns decades of lessons into.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T10:19:13.804920Z"
+  },
+  {
     "id": "gh-387153521",
     "source": "The Japan Times",
     "region": "Global",
