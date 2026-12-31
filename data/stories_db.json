@@ -1,5 +1,59 @@
 [
   {
+    "id": "gh-619199018",
+    "source": "SoraNews24",
+    "region": "Global",
+    "title": "Akihabara milk stands close, ending decades of tradition on two Tokyo train station platforms",
+    "summary": "Fans crowd station platforms for one last taste of Japanese milk in glass bottles. It was a sad day for milk lovers in Tokyo yesterday when two of the city’s iconic milk stands closed their shutters, bringing an end to more than 70 years of",
+    "url": "https://soranews24.com/2026/12/31/akihabara-milk-stands-close-ending-decades-of-tradition-on-two-tokyo-train-station-platforms/",
+    "links": [
+      {
+        "label": "SoraNews24",
+        "url": "https://soranews24.com/2026/12/31/akihabara-milk-stands-close-ending-decades-of-tradition-on-two-tokyo-train-station-platforms/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Akihabara milk stands close, ending decades of tradition on two Tokyo train.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T18:28:28.255750Z"
+  },
+  {
+    "id": "gh-19960804",
+    "source": "Guardian US",
+    "region": "Global",
+    "title": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+    "summary": " US embassy in Cuba advises Americans to consider leaving amid ongoing tensions after strike on Havana. Plus: The dumb AI moments of 2026      Don’t already get First Thing in your inbox? Sign up here      Good morning and happy last day of",
+    "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire",
+    "links": [
+      {
+        "label": "Guardian US",
+        "url": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire"
+      }
+    ],
+    "score": 3,
+    "customHook": "Cuban president vows never to ‘kneel before the empire’ | First Thing.",
+    "hasImage": false,
+    "pubDate": "2026-12-31T18:28:27.354155Z"
+  },
+  {
+    "id": "gh-51390727",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+    "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
+    "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Actor sues over Grand Theft Auto 6 character's resemblance to him.",
+    "hasImage": true,
+    "pubDate": "2026-12-31T18:28:27.104736Z"
+  },
+  {
     "id": "gh-367297265",
     "source": "The Japan Times",
     "region": "Global",
