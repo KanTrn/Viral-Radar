@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-945693962",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Over 12,000 still in temporary housing three years after Noto quake",
+    "summary": "A total of about 3,200 disaster public housing units are planned. But construction began for only about 800 of the total as of the end of November.",
+    "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/temporary-housing-noto-quake/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/temporary-housing-noto-quake/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Over 12,000 still in temporary housing three years after Noto quake.",
+    "hasImage": true,
+    "pubDate": "2027-01-01T07:55:04.715363Z"
+  },
+  {
+    "id": "gh-202755880",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "The world’s richest got richer for a fourth straight year in 2026",
+    "summary": "The 500 wealthiest people added $617 billion to their collective fortunes in 2026, according to the Bloomberg Billionaires Index.",
+    "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/world-richest-got-richer-2026/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/world-richest-got-richer-2026/"
+      }
+    ],
+    "score": 3,
+    "customHook": "The world’s richest got richer for a fourth straight year in 2026.",
+    "hasImage": true,
+    "pubDate": "2027-01-01T07:55:04.711893Z"
+  },
+  {
+    "id": "gh-356938793",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "The U.S. economy enters 2027 on solid footing but with new risks",
+    "summary": "Recent figures on consumer spending suggest one of the economy's most important drivers of growth remained resilient to close out 2026.",
+    "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-economy-2027-solid-footing-new-risks/"
+      }
+    ],
+    "score": 3,
+    "customHook": "The U.S. economy enters 2027 on solid footing but with new risks.",
+    "hasImage": true,
+    "pubDate": "2027-01-01T07:55:04.708101Z"
+  },
+  {
+    "id": "gh-887271960",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Fate of viral pet tiger sparks debate in China after influencers give up ownership in Ukraine",
+    "summary": "A Chinese influencer couple in Ukraine said they had relinquished ownership of their pet tiger and returned to China after police seized the animal over allegations of abuse.\nThe young woman, Gong, and her boyfriend, Chen, kept the two-year",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380009/fate-viral-pet-tiger-sparks-debate-china-after-influencers-give-ownership-ukraine",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380009/fate-viral-pet-tiger-sparks-debate-china-after-influencers-give-ownership-ukraine"
+      }
+    ],
+    "score": 4,
+    "customHook": "Fate of viral pet tiger sparks debate in China after influencers give.",
+    "hasImage": true,
+    "pubDate": "2027-01-01T07:55:02.846870Z"
+  },
+  {
     "id": "gh-684480147",
     "source": "The Japan Times",
     "region": "Global",
