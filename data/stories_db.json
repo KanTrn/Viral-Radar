@@ -1,5 +1,23 @@
 [
   {
+    "id": "gh-300668512",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+    "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Rose Bowl halted for first time ever as tornado and heavy rain.",
+    "hasImage": true,
+    "pubDate": "2027-01-01T22:34:50.574987Z"
+  },
+  {
     "id": "gh-216393453",
     "source": "SCMP People & Culture",
     "region": "Global",
