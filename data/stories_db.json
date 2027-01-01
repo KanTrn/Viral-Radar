@@ -1,5 +1,59 @@
 [
   {
+    "id": "gh-684480147",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Cinema’s arrival in Japan 130 years ago",
+    "summary": "Japan's cinematic story began with a Lumiere brothers screening in Osaka and grew into a rich cultural tradition.",
+    "url": "https://www.japantimes.co.jp/culture/2027/01/01/film/japanese-cinema-130th-anniversary/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/culture/2027/01/01/film/japanese-cinema-130th-anniversary/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Cinema’s arrival in Japan 130 years ago.",
+    "hasImage": true,
+    "pubDate": "2027-01-01T00:03:26.790811Z"
+  },
+  {
+    "id": "gh-565068497",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Japan Times 1952: Japan ready to enter treaty with Taipei, Yoshida letter says",
+    "summary": "Also in the archives, Japan receives 'blue-eyed' friendship dolls from the U.S. and pledges top $4.5 billion at Afghan aid conference in Tokyo.",
+    "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/history/japan-times-gone-by-january-2027/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/history/japan-times-gone-by-january-2027/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Japan Times 1952: Japan ready to enter treaty with Taipei, Yoshida letter.",
+    "hasImage": true,
+    "pubDate": "2027-01-01T00:03:26.787150Z"
+  },
+  {
+    "id": "gh-699770221",
+    "source": "BBC US & Canada",
+    "region": "Global",
+    "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+    "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+    "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+    "links": [
+      {
+        "label": "BBC US & Canada",
+        "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss"
+      }
+    ],
+    "score": 3,
+    "customHook": "Watch: Rose Parade volunteers react to historic postponement due to weather.",
+    "hasImage": true,
+    "pubDate": "2027-01-01T00:03:24.515928Z"
+  },
+  {
     "id": "gh-619199018",
     "source": "SoraNews24",
     "region": "Global",
