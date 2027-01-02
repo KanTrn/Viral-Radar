@@ -1,5 +1,77 @@
 [
   {
+    "id": "gh-849202131",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "Roughly 9.87 million people in Japan born in year of sheep",
+    "summary": "They accounted for 8.1% of the country's estimated total population of 122.2 million, the fourth-smallest share among the 12 zodiac signs.",
+    "url": "https://www.japantimes.co.jp/news/2027/01/02/japan/society/japan-year-of-sheep-population/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2027/01/02/japan/society/japan-year-of-sheep-population/"
+      }
+    ],
+    "score": 3,
+    "customHook": "Roughly 9.87 million people in Japan born in year of sheep.",
+    "hasImage": true,
+    "pubDate": "2027-01-02T11:09:10.973525Z"
+  },
+  {
+    "id": "gh-859391745",
+    "source": "The Japan Times",
+    "region": "Global",
+    "title": "U.S. and Israel reignite Iran conflict with wave of attacks",
+    "summary": "Iran announced a \"ban\" on oil tankers docking at terminals in the Persian Gulf or Sea of Oman, effective from 5 p.m. Tehran time Saturday.",
+    "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/",
+    "links": [
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2027/01/02/world/iran-us-israel-attacks/"
+      }
+    ],
+    "score": 3,
+    "customHook": "U.S. and Israel reignite Iran conflict with wave of attacks.",
+    "hasImage": true,
+    "pubDate": "2027-01-02T11:09:10.971228Z"
+  },
+  {
+    "id": "gh-665776303",
+    "source": "Japan Today",
+    "region": "Global",
+    "title": "Record low 288.43 million New Year postcards delivered on Jan 1",
+    "summary": "Japan Post Holdings said Saturday that a record low 288.43 million New Year greeting postcards (nengajo) were delivered nationwide on Jan 1, marking the 18th consecutive year of…",
+    "url": "https://japantoday.com/category/national/record-low-288.43-million-new-year-postcards-delivered-on-jan-1",
+    "links": [
+      {
+        "label": "Japan Today",
+        "url": "https://japantoday.com/category/national/record-low-288.43-million-new-year-postcards-delivered-on-jan-1"
+      }
+    ],
+    "score": 3,
+    "customHook": "Record low 288.43 million New Year postcards delivered on Jan 1.",
+    "hasImage": false,
+    "pubDate": "2027-01-02T11:09:10.051518Z"
+  },
+  {
+    "id": "gh-683168185",
+    "source": "SCMP People & Culture",
+    "region": "Global",
+    "title": "Chinese man jailed for killing debt collector to protect mum now owns stores, has family",
+    "summary": "A decade after the incident in which he killed a gangster who had humiliated his mother, Yu Huan is living an ordinary, peaceful life as a father of two and the owner of five grocery stores.\nIn 2016, a case shocked the nation. Yu, then 22, ",
+    "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380092/chinese-man-jailed-killing-debt-collector-protect-mum-now-owns-stores-has-family",
+    "links": [
+      {
+        "label": "SCMP People & Culture",
+        "url": "https://www.scmp.com/news/people-culture/trending-china/article/3380092/chinese-man-jailed-killing-debt-collector-protect-mum-now-owns-stores-has-family"
+      }
+    ],
+    "score": 3,
+    "customHook": "Chinese man jailed for killing debt collector to protect mum now owns.",
+    "hasImage": true,
+    "pubDate": "2027-01-02T11:09:09.092589Z"
+  },
+  {
     "id": "gh-812562516",
     "source": "SoraNews24",
     "region": "Global",
@@ -82,6 +154,10 @@
       {
         "label": "The Japan Times",
         "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/temporary-housing-noto-quake/"
+      },
+      {
+        "label": "The Japan Times",
+        "url": "https://www.japantimes.co.jp/news/2027/01/02/japan/noto-quake-victims-mourned/"
       }
     ],
     "score": 3,
